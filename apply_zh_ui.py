@@ -54,10 +54,12 @@ FLOAT_18 = bytes.fromhex("00009041")      # 18.0f，紧跟字体之后（AddFont
 SKIP_EXACT = {
     "ok", "auto", "yes", "no", "none", "true", "false",
     "xbox", "playstation", "windowed", "fullscreen", "borderless",
-    # Home 同时是键盘按键名；不能通用替换，导航页名由下面的定点补丁处理
+    # Home 同时是键盘按键名；导航页名由 PageName 偏移表定点处理
     "home",
+    # Saves 只出现在 PageName 偏移表里，通用替换够不到真实引用
+    "saves",
 }
-# 这三个词由锚点定点补丁处理，不能走通用替换（原因见 patch_special 注释）
+# 这三个词由锚点/指针定点补丁处理，不能走通用替换（原因见 patch_special 注释）
 SKIP_SPECIAL = {"play", "about", "russian"}
 
 # 内部键保护：这些位置的 "Cheats" 是代码拿来比较/分类的键，不是界面文字。
@@ -87,33 +89,24 @@ INTERNAL_KEY_ANCHORS = (
 # 锚点仍能命中，一键汉化可跨版本复用。
 # 两份锚点供 --check 精确判断：只看目标词是否落地，不会因别处出现同字而误报。
 SPECIAL_ANCHORS = (
-    # Play 紧贴 "Generic PnP Moni" 尾部，"前一字节必须是 NUL" 的规则会漏掉它。
-    # v1.5.1 中间插了 "Home"：Generic PnP MoniHome\0Play\0，旧锚点失效。
-    # 保留两套锚点：v1.5.1 新结构 + v1.4.x 旧结构（patch_special 会逐个尝试）。
-    # 槽位只有 Play\0 / PLAY\0（4~5 字节），「开玩」「开始游戏」放不下；
-    # 用单字「开」表达开始，既游戏向又不会踩坏下一个串。
-    # 注意顺序：Play 必须先于 Home 补丁，否则 Home 改掉后锚点不再匹配。
-    (b"Generic PnP MoniHome\x00Play\x00", b"Generic PnP Moni" + "主".encode() + b"\x00\x00" + "开".encode(),
-     21, "Play", "开"),
-    (b"Generic PnP MoniPlay\x00", b"Generic PnP Moni" + "开".encode(),
-     16, "Play", "开"),
-    # 导航 Home 被编译器并进 "Generic PnP MoniHome"，通用规则会漏；
-    # 键盘按键名 Home 是另一个独立串，已加入 SKIP_EXACT 保持英文。
-    # 锚点只取 Home 本身，避免被前面的 Play 补丁影响。
-    (b"Generic PnP MoniHome\x00", b"Generic PnP Moni" + "主".encode() + b"\x00\x00",
-     16, "Home", "主"),
-    # v1.5.1 底部大按钮是全大写 PLAY（SKIP_SPECIAL 按小写匹配会跳过它），
-    # 前面那处定点只修了导航的 Play。这处用紧邻的 INSTALL GAME 做唯一锚点。
-    # 注意：INSTALL GAME 本身也会被通用替换成「安装游戏」，所以检查锚点只取
-    # 按钮前的固定 NUL 填充 + 「开」，不能依赖后面的英文串。
-    (b"PLAY\x00INSTALL GAME\x00", b"\x00" * 16 + "开".encode() + b"\x00\x00",
-     0, "PLAY", "开"),
     # About 5 字符槽装不下 6 字节的「关于」，但紧邻的下一个字节本来就是 NUL，可借 1 字节
     (b"Bug Report\x00About\x00", "反馈".encode() + b"\x00" * 5 + "关于".encode(),
      11, "About", "关于"),
     # 语言显示名：小写 russian 是内部键（绝不能动），紧跟的才是显示名
     (b"russian\x00Russian\x00", b"russian\x00" + "俄语".encode(), 8, "Russian", "俄语"),
 )
+
+# 源码 PageName() 的返回值不是直接 lea，而是一张 int32 相对偏移表：
+#     lea rcx,[rip+table]; movsxd rax,[rcx+idx*4]; add rax,rcx; ret
+# 所以 Home/Saves/Play 没有普通 lea 引用。改表项指向新字符串才是正解，
+# 不用再借相邻 NUL 写单字。索引按 options.cpp 的 switch 顺序排列。
+NAV_TABLE_JOBS = (
+    (0, "Play", "开玩"),
+    (11, "Saves", "存档"),
+    (12, "Home", "主页"),
+)
+# 底部大按钮 PLAY 有两处 lea 引用，走迁移改写后可以写完整中文。
+PLAY_BUTTON_ZH = "开始游戏"
 
 
 # --------------------------------------------------------------------------- PE
@@ -224,6 +217,100 @@ def build_lea_index(pe: PE) -> dict[int, list[tuple[int, int]]]:
                 continue
         i += 1
     return idx
+
+
+# ------------------------------------------------------- PageName 偏移表
+def _page_table_looks_right(pe: PE, data: bytes, table_off: int, table_rva: int) -> bool:
+    """校验表项 0/11/12 确实指向 Play/Saves/Home（英文或已汉化都算）。"""
+    for idx, en, zh in NAV_TABLE_JOBS:
+        entry_off = table_off + 4 * idx
+        if entry_off + 4 > len(data):
+            return False
+        disp = struct.unpack_from("<i", data, entry_off)[0]
+        target_off = pe.rva2off(table_rva + disp)
+        if target_off is None:
+            return False
+        raw = data[target_off:target_off + 24]
+        if not (raw.startswith(en.encode() + b"\0") or raw.startswith(zh.encode() + b"\0")):
+            return False
+    return True
+
+
+def find_page_name_table(pe: PE, data: bytes):
+    """定位 options.cpp::PageName() 用的 int32 相对偏移表。
+
+    反汇编特征（v1.6.1）：
+        cmp ecx,0dh
+        ja  default
+        mov eax,ecx
+        lea rcx,[rip+table]
+        movsxd rax,dword ptr [rcx+rax*4]
+        add rax,rcx
+        ret
+    只认这组特征，避免撞上 exe 里别的「lea + movsxd + add + ret」。
+    返回 (表文件偏移, 表RVA)；找不到返回 None。
+    """
+    _n, tva, _vsz, tra, trsz = pe.sec(".text")
+    code = pe.data[tra:tra + trsz]
+    head = b"\x48\x8d\x0d"                    # lea rcx,[rip+disp32]
+    tail = b"\x48\x63\x04\x81\x48\x01\xc8\xc3"  # movsxd/add/ret
+    i = 7
+    while i + 15 <= len(code):
+        if (code[i:i + 3] == head and code[i + 7:i + 15] == tail
+                and code[i - 7:i - 4] == b"\x83\xf9\x0d"   # cmp ecx,0dh
+                and code[i - 4] == 0x77                   # ja short
+                and code[i - 2:i] == b"\x89\xc8"):         # mov eax,ecx
+            disp = struct.unpack_from("<i", code, i + 3)[0]
+            table_rva = tva + i + 7 + disp
+            off = pe.rva2off(table_rva)
+            if off is not None and _page_table_looks_right(pe, data, off, table_rva):
+                return off, table_rva
+            i += 15
+            continue
+        i += 1
+    return None
+
+
+def build_page_table_jobs(pe: PE, data: bytes):
+    """给 Home/Saves/Play 生成「迁移字符串 + 改表项」任务。
+
+    返回 [(英文, 中文bytes, [("table", 表项文件偏移, 表基址RVA)]), ...]
+    只接收仍是英文原文的表项，避免重复应用。
+    """
+    found = find_page_name_table(pe, data)
+    if not found:
+        return []
+    table_off, table_rva = found
+    jobs = []
+    for idx, en, zh in NAV_TABLE_JOBS:
+        entry_off = table_off + 4 * idx
+        if entry_off + 4 > len(data):
+            continue
+        disp = struct.unpack_from("<i", data, entry_off)[0]
+        target_rva = table_rva + disp
+        target_off = pe.rva2off(target_rva)
+        if target_off is None:
+            continue
+        if data[target_off:target_off + len(en) + 1] != en.encode() + b"\0":
+            continue
+        jobs.append((en, zh.encode(), [("table", entry_off, table_rva)]))
+    return jobs
+
+
+def build_play_button_jobs(pe: PE, data: bytes, lea_idx):
+    """底部大按钮 PLAY：锚定 INSTALL GAME，改两处 lea 引用。"""
+    rdra = pe.sec(".rdata")[3]
+    rd_end = rdra + pe.sec(".rdata")[4]
+    anchor = b"PLAY\x00INSTALL GAME\x00"
+    i = data.find(anchor, rdra, rd_end)
+    if i < 0:
+        return []
+    refs = []
+    for lea_rva, disp_off in lea_idx.get(pe.off2rva(i), []):
+        refs.append(("lea_disp", disp_off, lea_rva))
+    if not refs:
+        return []
+    return [("PLAY", PLAY_BUTTON_ZH.encode(), refs)]
 
 
 # --------------------------------------------------------------- 空闲区
@@ -506,14 +593,14 @@ def import_name_spans(pe: PE) -> list[tuple[int, int]]:
 def patch_special(buf: bytearray, pe: PE) -> list[tuple[str, int]]:
     """处理通用替换覆盖不到的少数界面词。
 
-    这三处都是「定长槽 + 紧邻 NUL」结构，直接就地写，绝不移动任何字节：
-      1. Play    —— 前一字节不是 NUL（Generic PnP Moni|Play），通用规则跳过
-      2. About   —— 译文 6 字节比原文 5 字节长，通用规则会走迁移分支，
+    这两处都是「定长槽 + 紧邻 NUL」结构，直接就地写，绝不移动任何字节：
+      1. About   —— 译文 6 字节比原文 5 字节长，通用规则会走迁移分支，
                     但导航块没有 lea 引用，迁移后 UI 仍读旧地址。实际槽后
                     紧邻一个空闲 NUL，借来即可，不移动任何东西。
-      3. Russian —— 表里原先没有；小写 russian 是内部语言键不能改，
+      2. Russian —— 表里原先没有；小写 russian 是内部语言键不能改，
                     只改紧跟其后的显示名。
 
+    Home/Saves/Play 已改走 PageName 偏移表，底部 PLAY 走 lea 迁移，不再借字节。
     返回 [(英文, 命中处数), ...] 便于输出。
     """
     _n, _va, _vsz, ra, rsz = pe.sec(".rdata")
@@ -545,6 +632,73 @@ def patch_special(buf: bytearray, pe: PE) -> list[tuple[str, int]]:
 
 
 # --------------------------------------------------------------- 状态检查
+def page_table_state(pe: PE, data: bytes):
+    """读 PageName 偏移表，返回 [(英文, 期望中文, 状态), ...]。"""
+    found = find_page_name_table(pe, data)
+    if not found:
+        return []
+    table_off, table_rva = found
+    out = []
+    for idx, en, zh in NAV_TABLE_JOBS:
+        entry_off = table_off + 4 * idx
+        if entry_off + 4 > len(data):
+            continue
+        disp = struct.unpack_from("<i", data, entry_off)[0]
+        target_off = pe.rva2off(table_rva + disp)
+        if target_off is None:
+            continue
+        actual = data[target_off:target_off + 32].split(b"\0", 1)[0].decode("utf-8", "replace")
+        if actual == zh:
+            state = f"已汉化（{zh}）"
+        elif actual == en:
+            state = "未汉化"
+        else:
+            state = f"异常：{actual!r}"
+        out.append((en, zh, state))
+    return out
+
+
+def play_button_state(pe: PE, data: bytes, lea_idx) -> str:
+    """检查底部 PLAY 按钮的两处 lea 是否指向「开始游戏」。"""
+    rdra = pe.sec(".rdata")[3]
+    rd_end = rdra + pe.sec(".rdata")[4]
+    want = PLAY_BUTTON_ZH.encode() + b"\0"
+
+    # 补丁后 lea 已指向新串：先找中文串的引用。
+    i = rdra
+    while True:
+        i = data.find(want, i, rd_end)
+        if i < 0:
+            break
+        refs = lea_idx.get(pe.off2rva(i), [])
+        if refs:
+            return f"已汉化（{PLAY_BUTTON_ZH}，{len(refs)} 处 lea）"
+        i += 1
+
+    # 未补丁时 lea 仍指向 PLAY；用它判断「未汉化」并给出异常细节。
+    off = -1
+    for suffix in (b"INSTALL GAME\x00", "安装游戏".encode() + b"\0"):
+        off = data.find(b"PLAY\x00" + suffix, rdra, rd_end)
+        if off >= 0:
+            break
+    if off < 0:
+        return "未找到 PLAY 按钮"
+    refs = lea_idx.get(pe.off2rva(off), [])
+    if not refs:
+        return "未找到 lea 引用"
+    seen = []
+    for lea_rva, disp_off in refs:
+        if disp_off + 4 > len(data):
+            continue
+        disp = struct.unpack_from("<i", data, disp_off)[0]
+        target_off = pe.rva2off(lea_rva + 7 + disp)
+        actual = data[target_off:target_off + 32].split(b"\0", 1)[0] if target_off is not None else b""
+        seen.append(actual.decode("utf-8", "replace"))
+    if all(s == "PLAY" for s in seen):
+        return "未汉化"
+    return f"异常：{seen}"
+
+
 def is_patched(data: bytes) -> bool:
     """完整汉化 = 启动器字体已换 + F1/F10 内嵌字体也已换。
 
@@ -595,13 +749,17 @@ def do_check(exe: Path, orig: Path, data: bytes, rdra: int, rd_end: int,
                 kept += 1
             i += 1
     print(f"内部键保护 : {kept} 处保持英文（Cheats×3 / 联机诊断×2；被改会导致金手指失效）")
-    # 三处定点补丁：锚点本身含会汉化的词，英文锚点消失即说明补丁已落地
+    # 定点补丁：导航三词查 PageName 偏移表，底部 PLAY 查 lea，其余查锚点
     pe = PE(data)
     _n, _va, _vsz, rdra, rdrsz = pe.sec(".rdata")
     end = rdra + rdrsz
-    # 同一个词可能有多套跨版本锚点（如 Play 的 v1.4.x / v1.5.1 两种结构）。
-    # 按目标词聚合：任一英文锚点还在=未汉化；否则任一中文锚点在=已汉化。
-    # 不能逐锚点判断——旧版锚点在新版 exe 里本就找不到，会误报「两者都找不到」。
+    nav = page_table_state(pe, data)
+    if nav:
+        for en, _zh, state in nav:
+            print(f"定点 {en:<8}: {state}")
+    else:
+        print("定点 Home/Saves/Play: 未找到 PageName 偏移表（旧版 exe 结构）")
+    print(f"定点 {'PLAY':<8}: {play_button_state(pe, data, build_lea_index(pe))}")
     special_by_word = {}
     for anchor, zh_anchor, disp, en, zh in SPECIAL_ANCHORS:
         g = special_by_word.setdefault(en, {"en": [], "zh": []})
@@ -710,7 +868,7 @@ def do_apply(exe: Path, restore: bool, check: bool):
                 buf[off + len(zb):off + total] = b"\0" * (total - len(zb))
                 n_inplace += 1
             else:
-                need_reloc.append((en, zb, [off]))
+                need_reloc.append((en, zb, [("lea_src", off, None)]))
 
         # --- 拼接副本：逐位置按各自的 cap 处理 ---
         for off, (cap, imm_off) in tail_by_pos.items():
@@ -738,7 +896,14 @@ def do_apply(exe: Path, restore: bool, check: bool):
                 buf[tail:off + total] = b"\0" * (off + total - tail)
 
     # 2) 超长的写入空闲区 + 改引用
-    total_need = sum(len(zb) + 1 for _e, zb, _p in need_reloc)
+    # 导航三词走 PageName 偏移表；底部 PLAY 走 lea；其余长文本走普通 lea 索引。
+    nav_jobs = build_page_table_jobs(pe, data)
+    play_jobs = build_play_button_jobs(pe, data, lea_idx)
+    need_reloc.extend(nav_jobs)
+    need_reloc.extend(play_jobs)
+    special += [(en, len(refs)) for en, _zb, refs in nav_jobs + play_jobs]
+
+    total_need = sum(len(zb) + 1 for _e, zb, _refs in need_reloc)
     n_reloc = 0
     if need_reloc:
         hole_va, hole_end, hole_len = find_hole(pe, total_need)
@@ -746,16 +911,25 @@ def do_apply(exe: Path, restore: bool, check: bool):
             raise SystemExit("空闲区不足")
         base_off = pe.rva2off(hole_va)
         cur = base_off
-        for en, zb, pos in need_reloc:
+        for en, zb, refs in need_reloc:
             buf[cur:cur + len(zb)] = zb
             buf[cur + len(zb)] = 0
             new_rva = pe.off2rva(cur)
             cur += len(zb) + 1
-            for off in pos:
-                rva = pe.off2rva(off)
-                for lea_rva, disp_off in lea_idx.get(rva, []):
-                    d = new_rva - (lea_rva + 7)
-                    buf[disp_off:disp_off + 4] = struct.pack("<i", d)
+            for kind, off, aux in refs:
+                if kind == "lea_src":
+                    rva = pe.off2rva(off)
+                    for lea_rva, disp_off in lea_idx.get(rva, []):
+                        d = new_rva - (lea_rva + 7)
+                        buf[disp_off:disp_off + 4] = struct.pack("<i", d)
+                        n_reloc += 1
+                elif kind == "table":
+                    # PageName: return table_base + int32_offset
+                    buf[off:off + 4] = struct.pack("<i", new_rva - aux)
+                    n_reloc += 1
+                elif kind == "lea_disp":
+                    # lea reg,[rip+disp32]：disp 相对下一条指令
+                    buf[off:off + 4] = struct.pack("<i", new_rva - (aux + 7))
                     n_reloc += 1
 
     # 3) 字体与字形范围（启动器字体 + F1/F10 内嵌字体 + 字形范围）
