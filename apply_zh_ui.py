@@ -54,19 +54,11 @@ FLOAT_18 = bytes.fromhex("00009041")      # 18.0f，紧跟字体之后（AddFont
 SKIP_EXACT = {
     "ok", "auto", "yes", "no", "none", "true", "false",
     "xbox", "playstation", "windowed", "fullscreen", "borderless",
+    # Home 同时是键盘按键名；不能通用替换，导航页名由下面的定点补丁处理
+    "home",
 }
 # 这三个词由锚点定点补丁处理，不能走通用替换（原因见 patch_special 注释）
 SKIP_SPECIAL = {"play", "about", "russian"}
-
-# 源码核对：Home/Saves 是页面名，编译器把它们和相邻字面量并进了长串
-# （Generic PnP MoniHome / Trophies Saves Editor），所以「前一字节必须是 NUL」
-# 的防误改规则会漏掉。这里按源码上下文锚点强制收集并迁移到空闲区，
-# 只改引用，不碰原来的长串（键盘键名 Home 因此不会被误改）。
-FORCE_RELOCATE_ANCHORS = (
-    ("Home", b"Generic PnP MoniHome\x00", 16),
-    ("Saves", b"Trophies\x00Saves\x00Editor\x00", 9),
-)
-FORCE_RELOCATE_KEYS = {en for en, _a, _o in FORCE_RELOCATE_ANCHORS}
 
 # 内部键保护：这些位置的 "Cheats" 是代码拿来比较/分类的键，不是界面文字。
 # 血泪教训：把它们也译成「作弊」后，launcher/feature_sites.cpp 的
@@ -98,16 +90,24 @@ SPECIAL_ANCHORS = (
     # Play 紧贴 "Generic PnP Moni" 尾部，"前一字节必须是 NUL" 的规则会漏掉它。
     # v1.5.1 中间插了 "Home"：Generic PnP MoniHome\0Play\0，旧锚点失效。
     # 保留两套锚点：v1.5.1 新结构 + v1.4.x 旧结构（patch_special 会逐个尝试）。
-    (b"Generic PnP MoniHome\x00Play\x00", b"Generic PnP MoniHome\x00" + "玩".encode(),
-     21, "Play", "玩"),
-    (b"Generic PnP MoniPlay\x00", b"Generic PnP Moni" + "玩".encode(),
-     16, "Play", "玩"),
+    # 槽位只有 Play\0 / PLAY\0（4~5 字节），「开玩」「开始游戏」放不下；
+    # 用单字「开」表达开始，既游戏向又不会踩坏下一个串。
+    # 注意顺序：Play 必须先于 Home 补丁，否则 Home 改掉后锚点不再匹配。
+    (b"Generic PnP MoniHome\x00Play\x00", b"Generic PnP Moni" + "主".encode() + b"\x00\x00" + "开".encode(),
+     21, "Play", "开"),
+    (b"Generic PnP MoniPlay\x00", b"Generic PnP Moni" + "开".encode(),
+     16, "Play", "开"),
+    # 导航 Home 被编译器并进 "Generic PnP MoniHome"，通用规则会漏；
+    # 键盘按键名 Home 是另一个独立串，已加入 SKIP_EXACT 保持英文。
+    # 锚点只取 Home 本身，避免被前面的 Play 补丁影响。
+    (b"Generic PnP MoniHome\x00", b"Generic PnP Moni" + "主".encode() + b"\x00\x00",
+     16, "Home", "主"),
     # v1.5.1 底部大按钮是全大写 PLAY（SKIP_SPECIAL 按小写匹配会跳过它），
     # 前面那处定点只修了导航的 Play。这处用紧邻的 INSTALL GAME 做唯一锚点。
     # 注意：INSTALL GAME 本身也会被通用替换成「安装游戏」，所以检查锚点只取
-    # 按钮前的固定 NUL 填充 + 「玩」，不能依赖后面的英文串。
-    (b"PLAY\x00INSTALL GAME\x00", b"\x00" * 16 + "玩".encode() + b"\x00\x00",
-     0, "PLAY", "玩"),
+    # 按钮前的固定 NUL 填充 + 「开」，不能依赖后面的英文串。
+    (b"PLAY\x00INSTALL GAME\x00", b"\x00" * 16 + "开".encode() + b"\x00\x00",
+     0, "PLAY", "开"),
     # About 5 字符槽装不下 6 字节的「关于」，但紧邻的下一个字节本来就是 NUL，可借 1 字节
     (b"Bug Report\x00About\x00", "反馈".encode() + b"\x00" * 5 + "关于".encode(),
      11, "About", "关于"),
@@ -662,19 +662,6 @@ def do_apply(exe: Path, restore: bool, check: bool):
 
     # 逐条收集：字符串副本位置
     jobs = []
-    forced: dict[str, list[int]] = {}
-    for en, anchor, off in FORCE_RELOCATE_ANCHORS:
-        if en not in table:
-            continue
-        i = rdra
-        while True:
-            i = data.find(anchor, i, rd_end)
-            if i < 0:
-                break
-            p = i + off
-            if p not in protected:
-                forced.setdefault(en, []).append(p)
-            i += len(anchor)
     for en, zh in table.items():
         if en.lower() in SKIP_EXACT or en.lower() in SKIP_SPECIAL:
             continue
@@ -691,7 +678,6 @@ def do_apply(exe: Path, restore: bool, check: bool):
             if (i == rdra or data[i - 1] == 0) and i not in protected:
                 pos.append(i)
             i += 1
-        pos.extend(p for p in forced.get(en, []) if p not in pos and p not in protected)
         if pos:
             jobs.append((en, eb, zb, pos))
 
@@ -719,7 +705,7 @@ def do_apply(exe: Path, restore: bool, check: bool):
 
         # --- 普通副本：整段写，超长则走迁移 ---
         for off in plain_pos:
-            if len(zb) <= len(eb) and en not in FORCE_RELOCATE_KEYS:
+            if len(zb) <= len(eb):
                 buf[off:off + len(zb)] = zb
                 buf[off + len(zb):off + total] = b"\0" * (total - len(zb))
                 n_inplace += 1
@@ -754,7 +740,6 @@ def do_apply(exe: Path, restore: bool, check: bool):
     # 2) 超长的写入空闲区 + 改引用
     total_need = sum(len(zb) + 1 for _e, zb, _p in need_reloc)
     n_reloc = 0
-    n_abs = 0
     if need_reloc:
         hole_va, hole_end, hole_len = find_hole(pe, total_need)
         if hole_len < total_need:
@@ -772,20 +757,6 @@ def do_apply(exe: Path, restore: bool, check: bool):
                     d = new_rva - (lea_rva + 7)
                     buf[disp_off:disp_off + 4] = struct.pack("<i", d)
                     n_reloc += 1
-                # 导航页名这类串在表里用绝对 VA (image_base + rva) 直接引用，
-                # 没有 lea 指令可改。同步把这些 8 字节指针指向新中文串。
-                old_va = pe.image_base + rva
-                new_va = pe.image_base + new_rva
-                pat = struct.pack("<Q", old_va)
-                rep = struct.pack("<Q", new_va)
-                j = 0
-                while True:
-                    j = buf.find(pat, j)
-                    if j < 0:
-                        break
-                    buf[j:j + 8] = rep
-                    n_abs += 1
-                    j += 8
 
     # 3) 字体与字形范围（启动器字体 + F1/F10 内嵌字体 + 字形范围）
     fonts = patch_fonts(buf)
@@ -811,7 +782,7 @@ def do_apply(exe: Path, restore: bool, check: bool):
     print(f"就地替换 : {n_inplace} 处")
     if n_tail:
         print(f"拼接改写 : {n_tail} 条（文字由代码拼装，已连同指令立即数一起改）")
-    print(f"迁移改写 : {n_reloc} 处 lea 引用 + {n_abs} 处绝对指针（{len(need_reloc)} 条长文本）")
+    print(f"迁移改写 : {n_reloc} 处引用（{len(need_reloc)} 条长文本）")
     if skipped:
         print(f"未汉化   : {len(skipped)} 条（改动会超出代码拼装点，保留英文更安全）")
         for en, zb, cap, why in skipped:

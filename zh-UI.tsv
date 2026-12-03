@@ -56,7 +56,7 @@ The game has not connected to the online service yet.	游戏尚未连接到联�
 Connecting to the online service...	正在连接联机服务…
 The friend list appears once the game has loaded it.	游戏加载完成后会显示好友列表。
 No friends yet.	暂无好友。
-Play	玩
+Play	开
 Display	显示
 Graphics	图形
 Gameplay	玩法
@@ -82,7 +82,7 @@ BY SAULOB	SAULOB
 Sponsor on GitHub	赞助 GitHub
 Quit	退
 Save	存
-PLAY	玩
+PLAY	开
 Back	返
 Cancel	取消
 OK	OK
@@ -504,7 +504,7 @@ No .pkg files or folders here.	没有 .pkg 文件或目录
 ../  (parent folder)	../  (上级目录)
 Choose the .pkg file. Controller: D-pad to move, A to choose, B to cancel.	选择 .pkg 文件。手柄：十字键移动，A 选择，B 取消。
 Program folder	程序目录
-Home	主页
+Home	主
 Downloads	下载
 Desktop	桌面
 Documents	文档
@@ -1476,7 +1476,7 @@ DATA 1 to 3 are the three records inside SAVE0.DAT. They are not the SAVEDATA fo
 Gold belongs to the DATA slot, not to a character.	金币属于 DATA 槽位，不属于角色。
 Primary character	主要角色
 Each class is painted in five colors. A color changes hair, skin, clothing and armor together; it is the same color the game's Edit character screen sets.	每个职业有五种配色。换色会同时改变头发、皮肤、服装和防具，与游戏内「编辑角色」界面设置的颜色一致。
-Saves	存档
+Saves	档
 CRC	CRC
 Invalid	无效
 This save cannot be imported.	此存档无法导入。
