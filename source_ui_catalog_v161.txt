@@ -1,0 +1,1754 @@
+# Generated from saulob/dragons-crown-pro-pc v1.6.1 source
+# launcher/localization/pt_br_ui_text.cpp + Tr()/TrValue() call sites
+Online version mismatch
+You
+Friend
+Host
+This player is using an incompatible version of Dragon's Crown Pro PC.
+more friends are listed in the launcher.
+Press A or Enter to run it.
+Press A or Enter to copy it.
+OPTIONS
+CHEATS
+F10 Close
+Not saved to the launcher
+Unavailable
+30 FPS
+90 FPS
+120 FPS
+144 FPS
+165 FPS
+240 FPS
+Options menu
+Ping (Online Play)
+Applies after a restart.
+(restart)
+Some changes apply after a restart.
+D-pad / Arrows  Select
+Change
+Page
+Add
+Add 100 Skill Points
+Add 1,000 Gold
+Level Up (+1 Level)
+Fill Health
+Fill Ally Health
+Set Low Health
+Set Ally Low Health
+Runs once each time it is pressed. Nothing is saved.
+Cheats are not available for this game build.
+Session only: nothing here is saved to the launcher.
+Keyboard: type, Backspace to erase, Enter = OK, Esc = cancel
+Controller: Cross (A) = OK, Circle (B) = cancel
+Up/Down or D-pad: choose   Enter or Cross (A): OK   Esc or Circle (B): cancel
+Loading shader cache...
+Loading shader cache
+Preparing graphics...
+The first start after an update takes longer.
+What other players see. It is changed in the launcher.
+Online play is not active in this session; the log says why.
+The game has not connected to the online service yet.
+Connecting to the online service...
+The friend list appears once the game has loaded it.
+No friends yet.
+Play
+Display
+Graphics
+Gameplay
+Cheats
+Controls
+Online
+Trophies
+About
+Check the game files and start playing.
+Window, monitor, scaling and presentation.
+Resolution, anti-aliasing and texture filtering.
+Frame rate readouts.
+Optional gameplay modifiers
+Controller and keyboard.
+Play with others over the Internet: friends and the connection test.
+Your trophies on this PC.
+This port, and where your files and settings live.
+Enter  Play     Alt+F4  Quit     Ctrl+S  Save
+Save keeps the launcher settings. Play saves them and starts the game.
+PC PORT   ·   
+BY SAULOB
+Sponsor on GitHub
+Quit
+Save
+PLAY
+Back
+Cancel
+OK
+Confirm
+Settings saved.
+Could not save the settings.
+Settings saved. Starting game...
+Ready to play
+Game files needed
+Different version of Dragon's Crown Pro
+Could not read the game files
+Install the game from your own .pkg file.
+Install a supported build from your own .pkg file.
+Check that the game folder can be read, then install again.
+Game files
+Select your own legally obtained Dragon's Crown Pro PKG, or an already extracted game folder (the one with eboot.bin, sce_module and sce_sys). Supported: 
+. The USA 1.01, Japanese 1.02 and 1.03 and Asia/Hong Kong 1.02 updates are installed over their respective 1.00 base packages. The game is prepared in the game folder next to the program (about 6 GB). The game itself is not included. Reinstalling keeps your saves and settings.
+The game files are not ready: see the Play page.
+Wait for the installation to finish.
+Wait for the game file changes to finish.
+Wait for the current install to finish.
+Run the Connection test on the Online page before playing online.
+Connection test required
+Reinstall game...
+Install game...
+Install the game first
+Could not start the game. 
+Could not start the game.
+The saved Controller prompts or Arachnophobia Safe Mode could not be applied to the game files.
+Open the launcher to change them, or see the log.
+. Install the game files first.
+Install failed: 
+No graphics card found
+Vulkan is not available on this system
+This system does not support Vulkan 1.1
+Graphics card detection is off in software recovery mode
+Graphics card detection was skipped (it did not finish last time)
+Select your Dragon's Crown Pro package
+Select your Dragon's Crown Pro extracted game folder
+From PKG...
+From PKG file...
+Select your Dragon's Crown Pro extracted update folder
+Select your Dragon's Crown Pro update package
+Open the update folder with eboot.bin and sce_sys, then select it.
+Install update
+Install update...
+Installed versions
+Active version
+Switch to this version
+Remove this version
+Remove this version?
+Cannot remove this version
+{version} is required by the following installed updates:
+Remove these updates first.
+Are you sure you want to remove {version}?
+Only this installed version will be removed.
+Your saves and settings will be kept.
+{version} will become the active version.
+The launcher will return to Install game.
+The remaining versions need to be reinstalled before you can play.
+Wait for the current game files operation to finish.
+Finish the current operation before choosing an installation source.
+Unset DCP_GAME_BUILD before removing a version.
+Close the game before removing a version
+Removing installed version...
+Could not remove the installed version
+Close programs using the game files and try again.
+Version removed: 
+Base game.
+Update laid over the base game. It can be removed.
+Complete package: the base game and the update in one. There is no separate update to remove.
+Not ready: install it again.
+Required by an installed update.
+A newer update is installed
+This update is older than the installed one. Remove the installed update first to go back.
+This game already contains this update
+It was installed from a complete package that includes the update, so there is nothing to apply. Nothing was changed.
+The installed complete package is not ready
+This version's folder holds a complete package that does not pass the check. Nothing was changed. Use Replace with update on the Play page to lay this update over the base game instead.
+This is the base game package
+Install update needs an update package. Use Install game for the base game.
+This is an update package
+Install game needs the base game. Use Install update for an update package.
+Update for another game version
+Install the matching game version before applying this update.
+Another installation is running
+Another window or setup is changing the game files. Wait for it to finish, then try again.
+Close the game before changing the installed game versions.
+Close the game before switching the game version
+Checking the installed version...
+Base game
+To play the base game again, install its base package with Reinstall game. The complete package stays installed.
+The active game is a complete package that already includes version 
+Replace the complete package with this update?
+The complete package folder is replaced by the base game with this update laid over it, so the update can be removed later. The complete package stays in place until the new installation is ready and checked.
+Saves, settings and DLC are kept.
+This version is installed from a complete package. It can be replaced by the base game with this update laid over it.
+Replace with update...
+From extracted folder...
+PS4 packages (*.pkg)
+Display mode
+Borderless Fullscreen fills the monitor. F11 switches while playing.
+Windowed
+Borderless Fullscreen
+Window size
+The game window's size in pixels in Windowed mode. The picture keeps its shape: other window shapes get black bars.
+Monitor
+The display the game opens on.
+(the game's own size)
+Display 
+ (not connected)
+ (primary)
+Aspect Ratio
+Sets the game's target rendering format and the Window size choices.
+This game build renders at 16:9; the other aspect ratios are not available for it.
+16:9 Original
+16:10
+21:9 Ultrawide
+32:9 Super Ultrawide
+4:3
+5:4
+True Ultrawide
+Experimental. Expands gameplay beyond 16:9. Some scenes may show unintended background elements. Available with 21:9 and 32:9.
+This game build's scene projection is not verified; True Ultrawide is not available for it.
+Renderer
+Auto picks the best renderer and Vulkan version this system supports. Vulkan 1.3 is the standard renderer for modern graphics cards. Vulkan 1.2 and 1.1 are experimental modes for older graphics cards and drivers: they can be slower and still need specific hardware features, so not every Vulkan 1.2 or 1.1 card can run them. OpenGL is an experimental alternative that renders only part of the game's features. A choice other than Auto is used as is: when it cannot run, the game says what is missing. Takes effect the next time the game starts.
+OpenGL (Experimental)
+Auto picks the best renderer and Vulkan version this system supports. Vulkan 1.3 is the standard renderer for modern graphics cards. Vulkan 1.2 and 1.1 are experimental modes for older graphics cards and drivers: they can be slower and still need specific hardware features, so not every Vulkan 1.2 or 1.1 card can run them. OpenGL and Direct3D 11 are experimental alternatives that render only part of the game's features. A choice other than Auto is used as is: when it cannot run, the game says what is missing. Takes effect the next time the game starts.
+Direct3D 11 (Experimental)
+Graphics card
+Vulkan 1.2 (Experimental)
+Vulkan 1.1 (Experimental)
+Auto (Recommended)
+(not supported)
+Auto uses %s on this graphics card.
+This graphics card cannot use %s. Missing: %s.
+Auto uses OpenGL: no graphics card here can run the Vulkan renderer.
+Selects which graphics card renders the game. If the selected card is no longer available, the first available card is used.
+VSync
+On prevents tearing. Off allows it, for the lowest latency and G-Sync/FreeSync.
+Presentation
+Controls how the rendered image fits a window or display with a different aspect ratio.
+Letterbox
+Stretch
+Scaling and sharpening
+Upscaling
+Enlarges the game's picture to a bigger window with AMD FidelityFX Super Resolution 1. It has no effect when the window is the size of the render resolution or smaller.
+FSR 1
+Sharpening
+Sharpens the final picture (AMD RCAS). It applies when the window is the size of the render resolution, or together with FSR 1 in a bigger window.
+Sharpening strength
+How strong the sharpening is.
+Render resolution
+The resolution the game renders at. It is separate from the window size: the picture is scaled to the window. 1440p and above need a powerful graphics card.
+This game build renders at its original size; the custom render resolutions are not available for it.
+Native (1080p)
+480p
+720p
+1440p
+1800p
+4K
+Anti-aliasing
+SMAA smooths jagged edges on the finished picture, at a small cost in performance.
+SMAA
+Texture filtering
+Sharper textures on floors and walls seen at an angle. Game uses the game's own filtering.
+Game
+Menu & Subtitles
+Language used by game menus and subtitles.
+English
+French
+German
+Italian
+Portuguese (Brazil)
+Spanish
+Traditional Chinese
+Korean
+Japanese
+Voice Language
+Game Default
+The language of every spoken voice: your characters, resurrected and AI party members, NPCs, enemies and the narrator. Each keeps its own voice; only the language changes. Menu & Subtitles do not change. Game Default leaves the game's own choice. Applies at the next game start.
+The language of every spoken voice: characters, NPCs, enemies and the narrator. Each keeps its own voice. Menu & Subtitles do not change.
+Frame rate
+60 FPS is the original game rate. 30 shows every second frame. 120 and faster draw extra frames between the game's own on supported game builds: game speed, animation timing and online play stay as they were, and characters, scenery and the camera move more smoothly. 144 and 165 draw 120, Unlimited up to 240, as far as the display allows with VSync on. They need more CPU and GPU power. 90, and game builds without support, show the last frame again instead. Applies the next time the game starts.
+Unlimited
+60 FPS (Original)
+Frame rate in title
+Shows the frame rate in the window title: Dragon's Crown Pro | FPS: 60.00
+Render resolution in title
+Shows the game's render resolution in the window title: Dragon's Crown Pro | 1920x1080
+Frame counter
+Shows the frame rate and frame time in a corner of the game.
+Arachnophobia Safe Mode
+Redraws the Giant Spider as two soft cream bodies with two orange eyes, with no legs or fangs. Gameplay does not change. It rewrites one picture file in the installed game archive (a few seconds, reversible); the change is kept across reinstalls.
+Story Skip Offer
+Offers the game's built-in story skip when creating a new character
+Tutorial Skip Offer
+Lets new characters choose whether to begin the tutorial
+Allow overlay programs
+For programs that draw over games (recording, chat, store and performance overlays). On, PLAY starts the game as a separate program from this launcher, so they can attach to it cleanly. Off starts the game the usual way.
+Off
+On
+Hidden
+Shown
+At startup
+Show this launcher
+Off starts the game directly. Hold Shift while starting to bring it back.
+Off starts the game directly. Hold Shift while starting, or start the program with --launcher, to bring it back.
+Reset settings
+Put every setting back to its default.
+Reset all settings
+Put every setting back to its default?
+Settings reset to defaults.
+Settings reset to defaults. Save or press Play to keep them.
+Press a key...  (Esc cancels)
+(none)
+Cheats are disabled while Online Play is enabled
+Press F10 while playing to open the Cheats menu. Changes made there apply only to the current session. Meant for offline and local play.
+Cheats are not available for 
+Infinite Health
+Freezes local human players' current health
+Infinite Ally Health
+Freezes AI allies' current health
+Infinite Mana
+Prevent mana from decreasing when casting spells
+Infinite Ally Mana
+Prevent AI allies' mana from decreasing when casting spells
+Infinite Lives
+Prevent remaining lives from decreasing
+Infinite Durability
+Prevent equipped gear from losing durability
+Infinite Ally Durability
+Prevent AI allies' equipped gear from losing durability
+Infinite Arrows
+Prevent the Elf's arrows from decreasing
+Infinite Skill Points
+Prevent skill points from decreasing when spent
+Infinite Skill Uses
+Prevent equipped skill uses from decreasing when used
+Infinite Items
+Prevent consumable items from decreasing when used
+Infinite Gold
+Prevent gold from decreasing when spent
+Movement Speed
+Multiplies the normal movement speed
+Experience Multiplier
+Multiplies the experience each award adds
+Damage Taken
+Scales the damage local human players take
+Infinite Ally Skill Uses
+Prevent AI allies' equipped skill uses from decreasing when used
+Infinite Ally Items
+Prevent AI allies' consumable items from decreasing when used
+Damage Multiplier
+Multiplies the damage enemies take
+Controller
+Automatic: Xbox controllers work without setup.
+Controller prompts
+The buttons the game's prompts show. Xbox rewrites the button pictures in the installed game archives (a few seconds, reversible); the change is kept across reinstalls.
+Xbox prompts are not available for this game build.
+PlayStation (original)
+Keyboard
+Always on, together with the controller.
+Keyboard defaults
+Puts the keyboard controls and the port hotkeys back to their defaults.
+Reset to defaults
+Put every key back to its default?
+Reset
+Keys reset to defaults.
+Keyboard controls
+Port hotkeys
+Mouse
+Mouse Controls
+Enables mouse buttons, wheel and pointer controls during gameplay.
+Used together with the keyboard and the controller while Mouse Controls is On. Each mouse button presses one control; choosing a control another button has moves it. Pointer Control hides the cursor and moves the game's pointer with the mouse; the interaction button then performs the pointer interaction.
+Mouse defaults
+Puts the mouse buttons, wheel, Pointer Control Mode and pointer sensitivity back to their defaults.
+Put every mouse control back to its default?
+Mouse controls reset to defaults.
+Pointer Control
+Pointer Interaction
+Choose the control this mouse button presses.
+This button is Pointer Control. Pick another Pointer Control button below to use it for a control.
+Also performs the pointer interaction while Pointer Control is active.
+This button is Pointer Interaction while Always On is selected. Pick another Pointer Interaction button below to use it for a control.
+Pointer Control Mode
+Touchscreen
+Touchscreen Mode
+PS4 Touchpad
+PS Vita Direct Touch
+PS4 Touchpad moves the pointer by dragging your finger, like the touchpad of the PS4 version. PS Vita Direct Touch places the pointer where you touch the screen and a quick tap clicks there. Only physical touchscreens are affected, never a controller's touchpad. Applies at the next game start.
+Hold moves the game's pointer while the Pointer Control button is held. Always On moves it whenever the mouse is free for gameplay, which suits a trackpad.
+Hold
+Always On
+Steam Deck Trackpad
+Auto moves the game's pointer with the Steam Deck trackpad in Gaming Mode without holding Pointer Control, and the trackpad click is the Pointer Interaction. Off keeps ordinary mouse behavior, for a mouse plugged into the Steam Deck.
+Auto
+Not used while Always On is selected. The button is kept for Hold.
+moved from
+Hold this button and move the mouse to control the game's pointer. Releasing it goes back to normal play.
+While Pointer Control is active, this button performs the pointer interaction. It cannot be the same button as Pointer Control.
+Pointer Control and Pointer Interaction need two different mouse buttons.
+Mouse Sensitivity
+Controls how fast mouse movement moves the game's pointer.
+Default
+Wheel up
+Wheel down
+The button a wheel step presses. Off by default.
+Clear
+Press a mouse button...  (Esc cancels)
+Left Mouse
+Right Mouse
+Middle Mouse
+Mouse 4
+Mouse 5
+Click a key, then press the new one. Esc cancels. A key can be used for more than one control.
+That key cannot be used.
+Left stick up
+Left stick down
+Left stick left
+Left stick right
+Right stick up
+Right stick down
+Right stick left
+Right stick right
+Cross (A)
+Circle (B)
+Square (X)
+Triangle (Y)
+L1
+R1
+L2
+R2
+L3
+R3
+D-pad up
+D-pad down
+D-pad left
+D-pad right
+Options (Start)
+Touchpad left (Back)
+Touchpad right
+Cheats menu
+Window mode
+Comms Wheel
+Exit Game
+Controller shortcuts
+Controller Exit Shortcut
+Hold L1 + R1 + Options for 2 seconds to close the game. Applies at the next game start.
+Controller Comms Wheel Shortcut
+Opens the Comms Wheel in online rooms. Bare D-pad Up stays normal game input unless D-pad Up is selected. Applies at the next game start.
+View / Back + D-pad Up
+L1 + D-pad Up
+R1 + D-pad Up
+D-pad Up
+This open source PC port is maintained and developed in my free time. If you enjoy the project and would like to support its continued development, you can sponsor my work on GitHub.
+Support is completely optional and helps support ongoing improvements and future projects.
+Dragon's Crown Pro for PlayStation 4, running natively on this PC. The game itself is not included; it runs from the user's own copy.
+Where the prepared game is read from.
+Open game folder
+Saves and settings
+Settings, saves and caches.
+Open user folder
+Settings file
+Launcher choices stored as plain text.
+Show settings file
+Put the launcher and display settings back to their defaults.
+Diagnostics
+Detailed logging
+Keeps logs for normal sessions. Crash diagnostics are always preserved.
+Logs folder
+Open the folder containing session and crash logs
+Open logs folder
+Port version
+Platform
+Libraries
+Not installed
+Could not open the logs folder.
+Arachnophobia Safe Mode: 
+On.
+Off.
+Controller prompts: 
+Game files unchanged.
+Could not change the game files. See the log.
+Enabling Arachnophobia Safe Mode...
+Disabling Arachnophobia Safe Mode...
+Switching to Xbox prompts...
+Restoring PlayStation prompts...
+Restoring 
+Patching 
+Preparing the game...
+Verifying the installation...
+Finishing...
+Unpacking the game files...
+Checking the game files...
+Unpacking the update...
+Copying the game files...
+Checking the package...
+Checking the game folder...
+Cancelled
+Could not change the game files
+Game installed
+Dragon's Crown Pro is ready to play.
+Installation cancelled
+The installed game was not changed.
+Not a PS4 package
+Select the Dragon's Crown Pro .pkg file.
+This package cannot be unpacked
+It is encrypted for a PS4 console. Select a decrypted (fake) PKG of the game.
+Not a game folder
+Select the folder that contains eboot.bin, sce_module and sce_sys.
+Wrong game
+This is not Dragon's Crown Pro.
+This port supports 
+ and 
+The package or folder is incomplete or some of the game's files are missing. Copy or download it again.
+The package or folder could not be read or is damaged. Check it, then try again.
+Choose another source
+Select your game package or extracted game folder, not something inside the port's own game folder.
+Could not install the game
+The port's game folder holds other files. Move them out and try again.
+Not enough free space
+The game needs about 6 GB. Free up disk space and try again.
+The game files could not be written next to the port.
+Could not prepare the game
+The game's code could not be prepared. The log has the details.
+Base game required
+This package is an update. Install the 1.00 base package of the same game first (CUSA10454 1.00 USA, CUSA07001 1.00 Japan or CUSA10209 1.00 Asia/Hong Kong), then install the update.
+Game activated
+The selected build is now the active game.
+Already up to date
+This version is already the active game.
+Dragon's Crown Pro version not supported yet
+Diagnostic information was written to the latest log. Please share the latest log when reporting this version on GitHub.
+An unexpected error occurred.
+Online play
+Lets the game's own Online menu create and join rooms. Players meet in the lobby; the game itself runs directly between your PCs. With Leaderboard Participation on, your Online name and eligible results can appear in the public Leaderboards.
+Online name
+What other players see: up to 16 letters, digits, - or _.
+Your friend code
+Share this code so another player can add you.
+Connection test
+Checks that you can reach the online service and that other players can reach you. Takes a few seconds.
+Ping display
+Shows the round trip to the other players in game. F3 switches it while playing.
+Early Story Online
+Lets you host online play right after the tutorial. The tutorial remains single-player. Only the host needs this option; guests keep their own campaign progress. Early story rooms are friend/direct only.
+Cannot reach the online service right now. Run the Connection test for details.
+Incompatible
+New friend request
+     Accept
+Decline
+Not available right now
+Connecting...
+Copy
+Friend code copied.
+Testing...
+Run test
+Friends
+Add a friend
+Their friend code, for example ABCD-EFGH.
+Send request
+Your request is waiting for an answer.
+Cancel request
+Remove
+Settings
+Lobby
+Show me in Lobby
+Enable this option to let other Dragon's Crown Pro players see your Online name and send you a friend request.
+Other Dragon's Crown Pro players can see your Online name and send you a friend request.
+Players in Lobby
+Send friend request
+Pending
+Accept
+No players are currently visible in the Lobby.
+%s more players are not shown.
+The Lobby is not available right now.
+Refresh lobby
+Refreshing...
+Updated just now
+Updated %s min ago
+Version unknown
+Could not refresh the Lobby.
+That player is no longer in the Lobby.
+No friends yet. A friend in a room appears in the game's Join Friends Room list.
+Online, in a room
+Offline
+ wants to be your friend
+If Windows asks whether to allow network access, choose Allow access so other players can connect to you.
+Online service
+Your online identity could not be created.
+Cannot reach the online service. Check your internet connection.
+Connected.
+Not checked.
+Your router may stop some players from connecting to you.
+Direct connections
+Another router is in front of yours (often your provider's), so it cannot be opened automatically.
+Automatic setup is not available on your router.
+Router configuration
+Relay fallback
+Available. A match that cannot connect directly connects through the online service
+Not ready: cannot reach the online service
+Ready for online play
+Ready for online play through the relay
+Ready for online play; direct depends on your network
+Unlikely: your game and the online service use different public addresses (proxy or VPN?), and it cannot share the game's yet
+Your game and the online service use different public addresses (proxy or VPN?). Direct connectivity will be verified when joining a match
+Limited: the multiplayer UDP port could not be opened
+Limited: direct connections may be blocked by your network
+Limited: some players may not be able to connect to you
+Install a supported game to view its trophies.
+Trophy metadata requires a Trophy Key.
+Dragon's Crown Pro PC does not include or generate this key.
+You can enter your own key or import it from an existing shadPS4 installation.
+The Trophy Key could not decrypt this game's trophy metadata.
+Change the key, import another one, or remove it.
+Trophy list unavailable
+This game folder has no trophy pack. Install the game again.
+The game's trophy pack could not be read. Install the game again.
+Enter Trophy Key
+Import from shadPS4...
+Trophy Key
+Configured
+Change...
+No file chooser (zenity or kdialog) is installed, so a key file cannot be imported here. Use Enter Trophy Key instead.
+Select a shadPS4 keys.json or config.toml
+shadPS4 key files
+No valid Trophy Key was found in this file.
+The Trophy Key could not be saved. Check that the user folder can be written.
+A Trophy Key is already configured. Replace it?
+Remove the Trophy Key? Your trophies are kept.
+Show key
+Enter exactly 32 hexadecimal characters (0-9, A-F).
+Replace
+The Trophy Key could not be removed. Check that the user folder can be written.
+%d / %d unlocked     %d%%
+Saved trophies
+Names, icons and grades appear once the trophy list can be read.
+Trophy
+%d / %d unlocked
+%d / %d unlocked     %d / %d G
+UNLOCKED
+Platinum
+Gold
+Silver
+Bronze
+Unknown
+Select your Dragon's Crown Pro package (.pkg)
+Up
+Show all files
+This folder cannot be read.
+This folder is empty.
+No .pkg files or folders here.
+../  (parent folder)
+Choose the .pkg file. Controller: D-pad to move, A to choose, B to cancel.
+Select this folder
+Open the folder with eboot.bin, sce_module and sce_sys, then select it. Controller: D-pad to move, A to open, B to cancel.
+Program folder
+Home folder
+Downloads
+Desktop
+Documents
+Computer
+The game could not start
+Dragon's Crown Pro PC cannot run on this system.
+Checking for updates
+Update available
+Downloading update
+Verifying update
+Update ready
+Update check failed
+Update failed
+Release notes
+Contacting GitHub...
+Version 
+ is available
+You are using 
+UPDATE NOW
+Automatic installation is not available.
+Downloading update 
+Checking the download and preparing the files.
+ is ready. The launcher will restart.
+RESTART TO UPDATE
+Check your connection and try again.
+RETRY
+Checking for updates...
+Downloading update...
+This build's version could not be read.
+The update check could not start.
+The update check failed.
+The update response could not be read.
+The update address is not secure.
+The update package address is not secure.
+The update package has an invalid size.
+The checksum address is not secure.
+The published checksum file does not match its own digest.
+The published checksum file is not valid.
+The release does not provide a trusted SHA-256 checksum.
+The update download is incomplete.
+The downloaded update does not match its SHA-256 checksum.
+Cannot write the update manifest.
+The update download could not start.
+The update download failed.
+The update helper is missing from this installation.
+The update helper is missing from this installation. Reinstall this release to enable automatic updates.
+Automatic installation is available in the AppImage build.
+The updater has no package name for this build.
+The release response is too large.
+The game process was already created.
+The game runs in the launcher's process on this system.
+The update helper is only used on Windows.
+Cannot find a temporary folder for the update.
+Cannot find a free temporary folder for the update.
+The update workspace cannot be inside the installation.
+Cannot create the update workspace.
+Automatic installation is not available in this build.
+The update test checksum is not valid.
+Skip Intro
+Controller Rumble
+Off disables controller vibration.
+Off disables controller vibration. Applies at the next game start.
+Skip startup logos and the opening movie and go straight to the title screen
+Skips startup logos and the opening movie, then starts at the title screen.
+Unlock Gallery
+Unlocks all Gallery content while enabled without changing save progress
+Unlocks all Gallery content while enabled without changing save progress.
+Enable Boss Battle
+Share Boss Battle Statistics
+Sends your Boss Battle results (boss, class, level, difficulty, outcome, fight time and integrity) to the community server, also without Online Play. No save, inventory or name is sent, and these statistics are never shown in public rankings: the Leaderboards come from Online Play. Off discards results not sent yet. Applies at the next game start.
+Not available for this build yet: its executable has not been checked.
+Adds Boss Battle to the Dragon's Haven Inn menu, after Report adventurers. Fights there never change campaign progress. Online, only the host needs this option; guests with a compatible version join automatically.
+Adds Boss Battle to the Dragon's Haven Inn menu, after Report adventurers. Applies the next time the Inn menu opens. Fights there never change campaign progress. Online, only the host needs this option; guests with a compatible version join automatically.
+Adds Boss Battle to the Dragon's Haven Inn menu, after Report adventurers. Applies the next time the Inn menu opens. Fights there never change campaign progress. Online, only the host needs this option.
+Boss Battle
+Character Highlight
+View / Back + R3
+View / Back + L3
+L1 + R3
+R1 + L3
+Highlights your locally controlled character on this screen only: the chord on a controller outlines the player it drives, and again turns it off. Never shared online; every session starts with it off.
+Unlock Labyrinth of Chaos
+Unlock Ultimate + Tower of Mirages
+Opens the Labyrinth of Chaos as soon as the Stables are available. Floors, rewards and progress stay the game's own.
+Lets the Temple change the difficulty to Ultimate as soon as the Stables are available. On Ultimate, the Stables lead to the Tower of Mirages. Nothing is marked as cleared. A character on Ultimate stays on it when this is turned Off: change back to Normal at the Temple first.
+Return to tavern
+Attempts
+Return to Dragon's Haven Inn.
+Fight this boss with the party prepared in the Inn. Campaign progress does not change.
+Pending: not yet confirmed in game. The fight, the victory and the return to the Inn still need a full run.
+This boss cannot be started now.
+Boss Battle is not available for this game build.
+Fight All stopped: a safety check failed. The character progression saved so far is kept.
+Online Boss Battle is not available yet.
+Boss Battle did not start: the campaign save could not be protected. Try again.
+Boss Battle did not start: the campaign state could not be kept.
+Boss Battle: the game did not start the battle.
+Boss Battle: the game did not enter the boss arena.
+Boss Battle could not put the campaign back. Saving keeps your progress from before the fight; restart the game before playing on.
+Japanese Menu Buttons
+Off: %s confirms and %s cancels in menus. On: %s confirms and %s cancels, as in the Japanese release. Combat controls do not change. Applies at the next game start.
+Swaps Confirm and Cancel in the menus, as in the Japanese release. Combat controls do not change.
+Cross
+Circle
+60 FPS is the original game rate. 120 and faster draw extra frames between the game's own on supported game builds; game speed and animation timing do not change. 90 shows the last frame again.
+Borderless Fullscreen fills the monitor. F11 also switches it.
+Enlarges the picture to a bigger window with AMD FidelityFX Super Resolution 1.
+How the picture fits a window or display with a different aspect ratio.
+Keyboard bindings, port hotkeys and controller prompts are launcher-only.
+Language and Arachnophobia Safe Mode are launcher-only.
+Lets new characters choose whether to begin the tutorial.
+Offers the game's built-in story skip when creating a new character.
+Online name, friends and friend requests are managed in the launcher.
+Renderer, render resolution and texture filtering apply after a restart.
+Auto picks the best renderer and Vulkan version. Vulkan 1.3 is the standard renderer; Vulkan 1.2 and 1.1 are experimental modes for older cards and drivers, can be slower and need specific hardware features. OpenGL is experimental and renders only part of the game.
+Auto picks the best renderer and Vulkan version. Vulkan 1.3 is the standard renderer; Vulkan 1.2 and 1.1 are experimental modes for older cards and drivers, can be slower and need specific hardware features. OpenGL and Direct3D 11 are experimental and render only part of the game.
+The shape the game renders in. The saved window width follows it.
+SMAA smooths jagged edges on the finished picture, at a small cost in speed.
+Sharpens the final picture (AMD RCAS), alone or together with FSR 1 in a bigger window.
+Sharper textures seen at an angle. Game uses the game's own filtering.
+Shows the frame rate and frame time in a corner of the game. F2 also switches it for this session.
+Shows the frame rate in the window title.
+Shows the game's render resolution in the window title.
+Window size, Monitor and Graphics card are launcher-only: change them before pressing Play.
+Game files missing
+Windows could not start it (error %s).
+No player has that friend code.
+That is not a valid friend code.
+Too many friends or pending requests.
+The online service did not answer. Try again.
+The online service refused the request (%s).
+Request sent to %s.
+%s is now your friend.
+Connected · %s ms
+UDP endpoint available. Direct peer connectivity will be verified when joining a match
+UDP endpoint available on UDP port %s. Direct peer connectivity will be verified when joining a match
+UDP endpoint probably available. Direct peer connectivity will be verified when joining a match
+UDP endpoint probably available on UDP port %s. Direct peer connectivity will be verified when joining a match
+UDP endpoint available through your router. Direct peer connectivity will be verified when joining a match
+UDP endpoint available through your router on UDP port %s. Direct peer connectivity will be verified when joining a match
+May be blocked by your network or firewall.
+May be blocked by your network or firewall on UDP port %s.
+Your router may stop some players from connecting to you on UDP port %s.
+Cannot open UDP port %s. Another program may already be using it, or network security may be blocking it.
+Could not start the download.
+Could not reach the server. Check your internet connection and try again.
+The server answered %s.
+Cancelled.
+The server took too long to answer.
+The server sent more data than expected.
+The download was interrupted.
+The download failed. Check your internet connection and try again.
+Cannot write %s.
+Cannot read the downloaded update.
+The downloaded update is not a valid ZIP archive.
+The downloaded update is too large.
+The update archive is damaged.
+The update archive is empty.
+The update archive is too large when unpacked.
+The update archive holds too many files.
+Cannot create the update staging folder.
+Cannot read the update staging folder.
+Cannot write the update file %s.
+Cannot write the update job.
+Could not prepare the program environment.
+Could not start the program (%s).
+Automatic updates are only available in the Linux AppImage build.
+Cannot back up the installed AppImage.
+Cannot read the installed AppImage.
+Cannot replace the installed AppImage.
+Cannot write the updated AppImage next to the installed one.
+Cannot make the updated AppImage executable.
+The updated AppImage could not be verified.
+The downloaded AppImage or the installed AppImage is missing.
+Hidden Trophy
+Unlock this trophy to see what it is.
+All files
+Bug Report
+Report a problem and send it with one game log.
+No personal user data is intentionally included.
+Before anything is sent, the launcher takes addresses, user and computer names, private folders, passwords, online secrets and other players' details out of the selected log. Automatic filtering cannot promise to catch everything, so open the preview if you want to check what goes out.
+1. Report the problem
+2. Choose one game log
+3. Preview what will be sent
+4. Send
+What were you doing, what went wrong, and does it happen every time?
+No game log is available yet, so a report cannot be sent. Start the game once and try again. With Detailed logging off on the About page, only sessions that crashed keep a log.
+The newest logs of the game, most recent first. Only the one you choose is sent.
+Send this log
+Selected log
+Last written
+Size
+View selected log
+Preview
+Shows exactly what will be sent, after the privacy filter.
+Please describe the problem, minimum 10 characters
+There is no game log to send.
+Current launcher session
+Current session · Launcher + gameplay
+My reports
+Only reports sent from this PC are listed here.
+No reports sent from this PC
+New
+Investigating
+Awaiting player test
+Did this fix the issue?
+Yes, fixed
+No, still happening
+You confirmed that this issue is fixed
+The issue is still happening
+Please send a new Bug Report so we can receive fresh logs
+Send a new report
+Could not reach the online service. Your answer was not sent.
+Your answer could not be sent. Try again later.
+Fixed
+Cannot reproduce
+Duplicate
+Not a bug
+Closed
+Fixed in version
+Message from developer
+Updated
+Refresh
+Checking...
+Could not check for updates. The last known status is shown.
+View details
+Close details
+Report ID
+Submitted
+Status
+Status updated
+What was sent
+Hide report
+Loading...
+This report is no longer available online.
+Remove from this PC
+Removes it from this list only. The report stays with the developer.
+Remove this report from this PC?
+A report has an update
+Its status changed since you last looked.
+A report has a new reply
+The developer replied to one of your reports.
+New reply
+No longer available
+This report was removed from the online service. The last known status is shown.
+The report was sent, but it could not be added to My reports on this PC.
+Last gameplay
+Gameplay session
+Launcher only
+Open preview
+Close preview
+That log could not be read. Choose another one and try again.
+Send report
+Sends the selected log after the privacy filter is applied.
+Sending...
+Sending your report...
+This takes a few seconds.
+Report ID:
+Report sent successfully
+Copy report ID
+Report ID copied.
+Daily report limit reached
+Too many reports were sent recently
+Please try again later
+Cannot reach the online service
+Check your connection and press Send report again; your text is kept.
+The report was not accepted
+Change the description or choose another log, then send it again.
+The online service could not take the report
+This is not your fault. Try again in a few minutes; your text is kept.
+Description
+Launcher version
+Game build
+Game version
+CUSA
+Operating system
+Log shortened to its end
+Log after privacy filtering
+Editor
+Save Data
+Character
+Appearance
+Progression
+Equipment
+Apply Changes
+Unsaved changes
+You have unsaved changes. Apply them, discard them, or cancel.
+Select save
+None
+Current
+Modified
+Characters
+DATA slot
+The three DATA records inside SAVE0.DAT. Gold belongs to the DATA slot, not to a character.
+The gold of this DATA slot, up to 99,999,999.
+Import and Backup
+Select a Dragon's Crown save
+Save files
+Import rejected
+unknown error
+Import folder
+Import folder...
+Select a savedata folder
+Detected source
+Destination
+Confirm Import
+Select a save first.
+Import failed
+Save imported.
+Create backup
+Copy this save into the backup folder, dated and never overwritten.
+Backup created.
+Could not create the backup.
+Open backup folder
+Backups are stored in the user folder, under save_backups.
+Restore
+No backups yet.
+Restore backup
+Restores a dated backup over the selected save, backing up the current one first.
+Choose a backup
+Restore failed
+Backup restored.
+Select a save and DATA slot first.
+Selecting a character never writes to the save.
+Select a character to edit it. Nothing is written until Apply Changes.
+Back to Characters
+Lv
+Choose a character
+No character selected.
+Name
+Class
+Slot
+Character Editor
+The character's name, up to 8 letters.
+Level
+Skill Points
+Skill points available to spend.
+Gold belongs to this save data
+Stats
+Current HP
+Current hit points; at most the maximum.
+Maximum hit points.
+STR (Strength)
+CON (Constitution)
+DEX (Dexterity)
+INT (Intelligence)
+MGR (Magic Resistance)
+LUC (Luck)
+Could not write the character stats; nothing was applied.
+Difficulty
+Difficulty belongs to this character and can be changed here
+Normal
+Hard
+Infernal
+Ultimate
+Select a character first.
+Owned by
+Difficulty, story progress, the Labyrinth of Chaos and the Tower of Mirages are shown as they become proven. Gold is edited under Save; it belongs to the DATA slot.
+Equipment and inventory are read-only in this version. Editing them safely needs the full item-record layout, which is not yet proven.
+The changes are not valid and were not saved.
+Could not create a backup; the save was not changed.
+Could not write the save; the original was left untouched.
+Changes applied.
+Changes discarded.
+Fighter
+Amazon
+Elf
+Dwarf
+Wizard
+Sorceress
+Discard Changes
+The Editor has unapplied changes. Use Apply Changes or Discard Changes on the Editor page first.
+Asset unavailable
+Reset Part
+Hiding it can show areas the game never paints.
+Some saved looks could not be read; the others were kept. Apply Changes keeps a copy of the old file first.
+Saved looks could not be read. You can still edit; to save, keep a copy of the old file and start new looks.
+Keep a Copy and Start New
+A copy of the old looks was kept. Apply Changes saves the new ones.
+Could not keep a copy of the old looks; nothing was changed.
+Saved looks could not be opened, so changes to them cannot be saved now.
+Saved looks could not be read. Use Keep a Copy and Start New on the Appearance page, then Apply Changes.
+Saved looks could not be opened, so the changes were not saved.
+This look keeps a costume from another launcher version. Edits here change the original outfit.
+Armor
+Engraved Trim
+Crest
+Crest Accent
+Face
+Hood
+Hood Style
+Hood Style is unavailable for this Wizard model.
+Original
+Horns
+Sword
+Shield
+Shield Accent
+Accent
+Axe
+Bow
+Hammers
+Staff
+Eyes
+Bust Lace
+Sleeve Frills
+Random
+All Colors Random
+Gives every part a new color; visibility and the base color stay.
+Leather
+Skin
+Boots & Gauntlets
+Bikini
+Hood & Cape
+Tunic
+Collar
+Shorts
+Laces & Trim
+Quiver
+Arrows
+Boots
+Accessories
+Beard
+Cape
+Helmet
+Wrist Guards
+Belt
+Dress
+Hat
+Bodice
+Eye
+Hat Band
+Robe
+Trousers
+Pendant
+Gloves
+Compatible with PS4, PS3 and PS Vita saves.
+Import a complete save folder.
+Base Color
+Color
+The native color the custom changes are drawn over.
+Selected Part
+Click the character, or choose a part here.
+Recolors the part and keeps its painted shading.
+Visibility
+Part Visibility
+Part Color
+Edit Appearance
+Loading appearance...
+Loading Bug Report...
+Crash detected
+Attach crash report
+Includes the crash dump to help diagnose the problem. A crash dump may contain process memory used for diagnostics, and it is not filtered like the log.
+The crash dump of this session cannot be sent, so only the log is.
+Crash report
+sent as a file, not shown here
+Uploading the crash report...
+This can take a little longer than the report itself.
+The crash report was uploaded with it.
+The report was sent, but its crash report could not be uploaded.
+Retry crash report upload
+Loading Editor...
+Loading Trophies...
+Installed game
+save found
+saves found
+Install the game first to edit characters
+character
+characters
+No saves found for the installed game
+This save could not be loaded.
+Unable to load appearance
+Back to Character Editor
+Reset Custom
+Removes every custom change and shows the base color again.
+Remove every custom change of this character?
+Remove changes
+Keep changes
+Could not write the custom appearance; nothing was applied.
+Hair
+Tattoo
+Feather
+bytes
+Valid
+Missing
+Different version
+Read error
+Writes SAVE0.DAT after making a backup.
+Restores the saved values.
+Apply or discard the pending changes first.
+No installed game build was found. Install the game first; every title's saves are listed below.
+Apply or discard the pending changes to switch build.
+Version
+Prepared image
+Language archive
+Executable
+No save was found for this build's title. Start the game once, or import a save below.
+Saves of this build's title. SAVEDATA00 is the folder the game keeps SAVE0.DAT in.
+Save path
+Savedata folder
+CRC32
+SAVE0.DAT size
+This save is not valid. Restore a backup or import a save below.
+DATA Slot
+DATA 1 to 3 are the three records inside SAVE0.DAT. They are not the SAVEDATA folders.
+Gold belongs to the DATA slot, not to a character.
+Primary character
+DATA slots
+Invalid appearance value
+A character has an invalid appearance value. Pick a color for it, then Apply Changes.
+The preview draws the default weapon, not the equipped one.
+Each class is painted in five colors. A color changes hair, skin, clothing and armor together; it is the same color the game's Edit character screen sets.
+Character art unavailable
+Saves
+Your SAVE0.DAT files: overview, backups, export, import and restore.
+Characters, appearance and inventory.
+Loading saves...
+Selected save
+No saves found
+Play the game once and save, then come back. Saves are kept in the user folder's savedata folder.
+Valid save
+This save cannot be used
+It is shown for reference only: nothing on this page will back it up or replace it.
+This save belongs to the installed game.
+Overview
+Save folder
+CRC
+File size
+Invalid
+Unreadable
+Invalid: wrong file size
+Invalid: not a Dragon's Crown save
+Corrupt: CRC mismatch
+Not checked
+DATA Slots
+Empty
+The Editor edits the saves of the installed game.
+Save Management
+Copies this SAVE0.DAT into the backup folder. The save is not changed.
+Backups
+Where the backups of every save are kept.
+Folder containing SAVE0.DAT...
+No save is selected.
+The game is starting. Saves cannot be changed now.
+This save is not valid, so it cannot be backed up, exported or replaced from here.
+The Editor has unapplied changes. Apply or discard them on the Editor page before you import or restore a save.
+Choose an existing folder.
+That is the selected save itself. Choose another folder.
+Exporting into the launcher's savedata folder would replace a save without a backup. Use Import instead.
+That folder holds a folder named SAVE0.DAT. Choose another folder.
+Save exported.
+Could not export the save.
+This save cannot be imported.
+The chosen folder already has a SAVE0.DAT. Replace it with a copy of this save?
+Replace existing file
+The file in the chosen folder is replaced; the selected save is not changed.
+Replace file...
+Cancel export
+Source
+Replaces
+Backup
+Replace the selected save with the imported SAVE0.DAT?
+The selected save is backed up first.
+Replace the selected save
+Import and replace...
+Import
+Save imported. The previous save was backed up.
+Import failed.
+the source is the selected save itself
+the source is identical to the selected save
+the selected save is no longer valid
+the selected save changed on disk since it was loaded
+the import was planned for another save
+the import was not inspected successfully
+could not back up the destination save before importing
+the imported save did not read back identically
+could not write the temporary copy
+temporary copy did not reopen identically
+write refused: %s
+could not replace the save: %s
+reopened save failed validation: %s
+unexpected size %s
+missing DCSD magic
+CRC mismatch: %s
+Cancel import
+Replace the selected save with this backup?
+Restore...
+Backup restored. The previous save was backed up.
+Restore failed; the selected save was not changed.
+Details
+File
+Backup folder
+Choose the folder to export SAVE0.DAT to
+Choose the folder holding SAVE0.DAT
+Open the folder, then select it. Controller: D-pad to move, A to open, B to cancel.
+The save changed on disk since the Editor loaded it, so the changes were not written. The Editor reloaded the save.
+No installed game
+Install the game on the Play page. The Saves page manages the saves of the installed game.
+The save folders of the installed game. Choosing one never changes it.
+SAVE0.DAT file
+Folder
+ZIP archive
+RAR archive
+Source type
+Format
+SAVE0.DAT
+Yes
+No
+Dismiss
+PS Vita saves have not been verified with Dragon's Crown Pro. The file passes the Pro checks, but the game may not read it as expected.
+SAVE0.DAT or ZIP archive...
+The character's level. Press Enter to confirm a typed value.
+A character has an invalid appearance value. Fix it on the Editor page first.
+The source could not be read.
+The file is too large to be a Dragon's Crown save.
+No SAVE0.DAT was found.
+More than one different SAVE0.DAT was found. Choose the folder or archive of a single save.
+RAR archives are not opened by the launcher. Extract it first, then import the extracted folder.
+The archive could not be read as a ZIP file.
+The archive has an unsafe file path and was not opened.
+The archive is too large, or holds too many files, to be a single save.
+The archive is password protected.
+This PS Vita save is still encrypted. Export a decrypted SAVE0.DAT first.
+This is not a valid Dragon's Crown Pro SAVE0.DAT.
+PS3 layout, big-endian
+PS Vita container, encrypted
+Not a Dragon's Crown Pro save
+Dragon's Crown Pro layout
+Supported
+Not supported
+SAVE0.DAT did not pass PS3 plaintext validation. If it is encrypted, include its matching PARAM.PFD. A valid decrypted save can be imported without it.
+PARAM.PFD could not be read as the description of a Dragon's Crown PS3 save.
+Decryption requires a supported Dragon's Crown PS3 save directory name.
+SAVE0.DAT failed the integrity check against PARAM.PFD. Check that the two files come from the same unmodified save.
+SAVE0.DAT decryption could not be completed.
+SAVE0.DAT has an unexpected size for a Dragon's Crown PS3 save.
+The PS3 plaintext checksum in SAVE0.DAT is invalid.
+SAVE0.DAT is missing the expected Dragon's Crown PS3 plaintext header.
+SAVE0.DAT could not be identified as a supported Dragon's Crown PS3 save.
+PARAM.PFD is not a PS3 protected-file database
+PARAM.PFD has a version this launcher does not read
+PARAM.PFD is truncated
+PARAM.PFD does not list SAVE0.DAT
+PARAM.PFD has an invalid entry for SAVE0.DAT
+SAVE0.DAT does not have the size PARAM.PFD records
+PS3 layout, big-endian (decrypted)
+Unsupported PS3 save layout. Supported layout versions: 36 and 38.
+detected layout version %s
+layout version %s with an unexpected header
+layout version %s with an unexpected save structure
+The converted save failed Dragon's Crown Pro validation.
+Export PS4 save
+Export PS4 save...
+Copies this Dragon's Crown Pro SAVE0.DAT, byte for byte, into a folder you choose.
+Import PS4 save
+Import PS4 save...
+Replaces this save with a Dragon's Crown Pro SAVE0.DAT, a folder holding one, or a ZIP of it, after a confirmation. This save is backed up first.
+Import PS3 save
+Import PS3 save...
+Converts a valid Dragon's Crown PS3 save with a supported layout, including decrypted saves from RPCS3. Encrypted saves require their matching PARAM.PFD. A valid decrypted SAVE0.DAT can be imported on its own. Your current save is backed up before replacement.
+Source encryption
+Decrypted using PARAM.PFD
+Already decrypted. PARAM.PFD is optional.
+The selected save was left unchanged.
+Replace the selected save with the converted PS3 save?
+This is a PS3 save. Use Import PS3 save.
+This is a Dragon's Crown Pro save. Use Import PS4 save.
+This is a PS Vita save, not a PS3 save. Use Import PS4 save.
+Open Editor
+Names, levels, skill points, HP and appearance are edited on the Editor page.
+Choose the PS3 save folder containing SAVE0.DAT
+For an encrypted save, keep the matching PARAM.PFD in the same folder as SAVE0.DAT.
+Choose a SAVE0.DAT or an archive of a PS4 save
+Choose a PS3 save ZIP or decrypted SAVE0.DAT
+Save status
+Your current save will be backed up before it is replaced
+backup
+backups
+Delete...
+Delete backup
+This permanently deletes this backup
+Delete failed
+Backup deleted.
+Max HP
+Edit Inventory
+Inventory Editor
+Attack, durability, required level and the modifier values can be changed. Nothing is written until Apply Changes.
+Item names are unavailable because the game files could not be read.
+Weapon
+Accessory
+Item
+Items
+Items are shown as the game names them; the editor does not change them.
+Other
+Shared storage
+Not understood
+Select an item to see its details.
+Shared by every character in this DATA slot.
+This item is not understood by the editor and is kept unchanged.
+Durability
+All
+Attack min
+Attack max
+Rank
+Loading inventory...
+This character and DATA slot have no items.
+Required level
+Modifiers
+This item has no modifiers.
+Name will change to
+Changing modifier values can also change the item's generated name.
+Finish or correct the number you are typing before applying.
+The editor values and the item are out of sync; nothing was saved.
+Game limit:
+Max durability exceeds the limit the game keeps.
+Required level is invalid.
+Modifier value is outside the supported range.
+This item cannot be changed.
+An inventory change is not valid and was not saved.
+Unknown item %s
+Unknown modifier %s
+Special item (%s)
+Show
+Save archive (ZIP, RAR)
+All regions
+Backup file
+Backup information
+Backup time
+Choose a backup to import
+Choose the file. Controller: D-pad to move, A to choose, B to cancel.
+Current save
+Dragon's Crown save (.DAT)
+Dragon's Crown save or archive (.DAT, ZIP)
+From
+Import backup
+Import backup...
+Import...
+Missing (identified by its content)
+No backup information
+No backups match this filter.
+No backups of this save yet.
+No backups yet. The launcher also makes one before every change it writes.
+No matching files or folders here.
+Present
+Region
+Restore a backup from any supported region.
+Save backup (.DAT)
+Showing {shown} of {total} backups
+The selected save is backed up first. The backup itself is not changed.
+There is no SAVE0.DAT here, but there are several .DAT files. Choose the one file to import instead.
+This backup is not a single save file.
+This save
+Title ID
+Unknown region
+Unreadable (identified by its content)
+Unreadable backup information
+Japan
+Europe
+Asia
+Asia/Hong Kong
+Korea
+The current HP cannot be higher than the maximum HP.
+Max durability
+Category
+Weapons / Shields
+Search items...
+Search
+Sort
+Equipment level
+Bag
+This category has no items.
+No items match the search.
+Home
+Dragon's Crown Pro PC in numbers
+THE KINGDOM SO FAR
+RIGHT NOW
+LAST 30 DAYS
+Players online now
+Players playing online
+Open online games
+Peak players today
+TODAY
+Online sessions today
+Online games created today
+Players joined today
+Multiplayer sessions
+Online sessions since launch
+Players since launch
+MOST PLAYED CLASSES
+ONLINE LOBBY
+INSTALL GAME
+MANAGE GAME
+Live statistics unavailable
+Downloads come from GitHub releases. Multiplayer numbers are anonymous aggregate statistics from the online service.
+Could not record the characters' integrity; nothing was applied.
+Shared resources
+Leaderboard eligibility is tracked per character. Gold Held has its own eligibility.
+This online service accepts only characters never used with gameplay cheats or gameplay Editor changes (the Inventory Editor and the Character Editor's level, HP, gold, skill points, attributes and difficulty). The Saves page shows each character's integrity.
+This online service accepts only characters whose integrity is known, and it could not be read for the characters in play. The Saves page shows each character's integrity.
+This online service accepts only clean characters.
+Gameplay cheats or gameplay Editor changes were used with the characters in play.
+This game could not report the integrity of the characters in play.
+Changes apply at once. The Trophy Key and the trophy list are on the launcher's Trophies page.
+Trophy Notifications
+Notification Position
+Notification Duration
+Notification Size
+Notification Sound
+Notification Volume
+Shows a notification with the trophy's icon, name and grade when you earn one.
+Shows a notification with the trophy's icon, name and grade while you play, when you earn one.
+The corner or edge of the screen where trophy notifications appear.
+How long each trophy notification stays on screen, including its animation.
+How long each notification stays on screen, including its animation.
+The size of trophy notifications.
+Plays a short chime when a trophy notification appears.
+The chime's volume, separate from the game's own volume.
+Test Trophy Notification
+Shows a sample notification and its sound. Left and right choose the grade; A or Enter shows it. Nothing is unlocked or saved.
+Test notification shown.
+Trophy Notifications are Off.
+All Four
+Top Right
+Top Left
+Top Center
+Bottom Right
+Bottom Left
+Bottom Center
+Preview Notification
+Shows a sample notification and its sound here. Nothing is unlocked or saved, and trophy progress is never read.
+Restore Defaults
+Puts the trophy notification settings back to their defaults.
+Put the trophy notification settings back to their defaults?
+Trophy notification settings restored.
+Trophy earned!
+Bronze Trophy (Preview)
+Silver Trophy (Preview)
+Gold Trophy (Preview)
+Platinum Trophy (Preview)
+Leaderboards
+Compete with adventurers around the world
+Clean Play Only
+Leaderboards are part of Online Play
+Go to Online
+Cannot reach the online service right now.
+This online service does not offer Leaderboards yet.
+Boss Battle Parties
+Bosses Defeated
+Ranked Players
+Fight All
+Community
+My Records
+Most Bosses Defeated
+Fastest Boss Kill
+Boss Mastery
+Fastest Clear
+Most Clears
+Best Progress
+Period
+Play Mode
+Scope
+Boss
+This Week
+This Month
+All Time
+All Classes
+All Difficulties
+All Modes
+All Bosses
+Solo
+Solo with NPCs
+Local Co-op
+Online Co-op
+Global
+Harpy
+Wyvern
+Doom Beetle
+Golem
+Gazer
+Pirates
+Minotaur
+Vampire
+Warlock
+Medusa
+Wraith
+Killer Rabbit
+Kraken
+Cyclops
+Chimera
+Gargoyle Gate
+Red Dragon
+Arch Demon
+Ancient Dragon
+Demon Lord
+Player
+Wins
+Time
+Date
+Progress
+Clears
+The online service did not answer.
+Retry
+%s ranked players
+Players Online
+Players in Boss Battle
+Most Defeated Bosses
+Most Played Classes
+No data yet.
+attempts
+wins
+Online Name
+Character Integrity
+Best Boss Time
+Local Records
+Local Best
+Ranked Best
+Trophy Collection
+The trophy list is not available: see the Trophies page.
+View Trophies
+Clean
+Ineligible Party Member
+Unsupported Game Version
+Time not ranked: Native High Refresh Rate timing is not verified yet
+%s matches
+%s result(s) waiting for the other players of the fight.
+Trying again in %s s
+Share of players with a synced collection, since %s
+Trophy %s
+All 20 Bosses Clears
+All 20 Bosses: Best Progress
+All 20 Bosses: Fastest Clear
+All 20 Bosses: Most Clears
+All 20 bosses in one run (the game's Fight All), fastest combat time.
+Average Completion
+Best time against one boss, at one difficulty and play mode.
+Boss Battle Difficulties
+Boss Battle figures come from shared statistics, cheats included; ranked counts are clean only.
+Boss Wins
+Clean Boss Battle wins.
+Clean Trophy Unlocks
+Clear search
+Competitive Leaderboards show eligible results earned with clean characters. Gold Held uses shared resources' eligibility.
+Completion
+Connection failed
+Different bosses defeated, out of 20.
+Each player's shared trophy collection, older trophies included. Not proof of clean play.
+Enable Leaderboard Participation to compete and view global rankings
+Enable Participation
+Every result on this PC, cheats included. Only eligible results rank.
+Highest Level
+Leaderboard Participation
+Leaderboard participation is disabled
+Most Earned Trophies
+Most bosses defeated in one run (Fight All).
+New trophies earned with clean play.
+No player matches this search.
+No ranked players yet.
+Clear a stage with Online Play on and a clean character to set the first record.
+Defeat a boss in Boss Battle with Online Play on and a clean character to set the first record.
+Unlock a trophy with Online Play on and a clean character to set the first record.
+Trophy collections appear here once they are synced with Online Play on.
+None of your friends is ranked here yet.
+Results not ranked:
+On: your Online name, eligible results including combat statistics, and trophy collection appear in the public Leaderboards, and you can see them. Off: you are removed from every public board and cannot view them; your records are kept for when you turn it on again.
+Online Play is off
+Online Play is required to participate in the Leaderboards
+Platinum Players
+Players
+Ranked Boss Wins
+Rarest Trophies
+Runs that defeated all 20 bosses (Fight All).
+Search player
+Server unavailable
+Shared collections, older trophies included
+Stages Cleared
+Stages Played
+Stages won: the game's own stage clear, not a loss or a stage left.
+Every stage that reached its end: won, lost or left.
+The character's level at a clean stage end.
+The installed game's trophy list is needed
+The online service cannot be reached right now.
+This online service needs an update for this tab.
+Too many requests
+Top 10 Most Earned Trophies
+Top Trophies
+Top Trophy Hunters
+Total
+Trophies Shared
+Trophy Hunters
+Trying again...
+Unsupported server version
+Update failed. Showing the last data.
+Updating...
+With Leaderboard Participation on, your Online Name, eligible results (stages, level, classes, Boss Battle and combat statistics and other competitive results), your characters' names, classes and levels, your Gold Held and your trophy collection appear in public Leaderboards. Results from before you confirm are never published.
+Combat
+Combat Statistics
+HP lost to hits in every stage played solo, in local co-op or online.
+Combat statistics appear when an adventure with a clean character ends, whether the stage was cleared or not.
+No combat statistics available.
+Competitive combat records are unavailable.
+Not enough gameplay data yet
+Total Damage
+Highest Hit
+Enemies Defeated
+Critical Hits
+Total Damage Dealt
+Statistic
+Local
+Competitive
+Damage dealt to enemies, without overkill, in every stage played solo, in local co-op or online.
+The largest damage one hit dealt to an enemy.
+Enemies the game counts as defeated by the character.
+Hits the game itself marked as critical.
+Local: every stage this PC played, whatever the character's integrity. Competitive: what this character did while it and the session were clean, published to the Leaderboards. Healing Done is not tracked.
+Gold Held
+The gold each player holds now in their richest save with clean gold: a balance, not the gold earned.
+Each character's level, reached as a clean character.
+Cheats Used
+Editor Used
+Cheats & Editor Used
+Unknown Character Integrity
+Clean Character
+Clean Characters
+Only clean characters qualify for competitive Leaderboards.
+Names, colors and appearance changes are safe.
+Applying these changes will make this character ineligible for future competitive Leaderboard results.
+Applying these changes will make the shared Gold Held balance ineligible.
+You can keep playing with this character, including multiplayer where the server allows it.
+Appearance changes do not affect Leaderboard eligibility.
+Gameplay edits affect Leaderboard eligibility, not online play.
+Safe to edit
+Gameplay edits affect competitive Leaderboards, but do not prevent normal or online play.
+Name and appearance changes are always safe.
+Affects ranking eligibility
+Name changes do not affect Leaderboard eligibility.
+Level edits affect future competitive results.
+Skill point edits affect future competitive results.
+HP edits affect future competitive results.
+Attribute edits affect future competitive results.
+Difficulty edits affect future competitive results.
+Equipment edits affect future competitive results for this character.
+Gold is shared by every character in this DATA slot; editing it affects only the Gold Held Leaderboard.
+This server requires clean characters. Check Character Integrity on the Saves page.
+Gameplay edits and cheats affect future results for that character. Multiplayer follows the server's rules.
+Eligible for competitive leaderboards
+Not eligible for new competitive Leaderboard results.
+Character integrity could not be verified
+Shared resource integrity could not be verified
+Clean Resources
+Gold Held is eligible
+Gold Held is not eligible
+Favorite Class
+Favorite Class:
+Characters and Gold Held appear here once clean characters are synced with Online Play on.
+Levels from each player's synced saves, All Time. A character ranks with the level it reached while its save was clean.
+Online service version %s
+Needed: %s
+Search player or character
+Total Characters
+Ranked Characters
+Most Played Class
+Lv %s
+Unknown Resource Integrity
+Reading...
+Online play stays available. Each character ranks on the competitive Leaderboards on its own integrity; an edited character never keeps the others out. The Saves page shows each save's characters.
+%s ranked player
+%s ranked character
+%s ranked characters
+%s match
+Based on %s synced collection
+Based on %s synced collections
+%s player
+%s players
+Not enough data yet
+Show Me
+You are not ranked in this category yet
+No matches
+Searching...
+Percentage of stages played with each class
+Percentage of characters created for each class
+MOST CREATED CLASSES
+Most Played Bosses
+This category has no items.No items match the search.
+Cannot remove this versionRemove this version?
+Restoring Patching 
+PLAYINSTALL GAME
+From PKG file...From extracted folder...
+Safe to editAffects ranking eligibility
+.
+ACross
+BCircle
+On.Off.
+Trophy 
+Online service version 
+Needed: 
+Trying again in  s
+Clean Play OnlyShared collections, older trophies included
+No player matches this search.None of your friends is ranked here yet.No ranked players yet.
+ match matches
+ 
+ player players
+Based on  synced collection synced collections
+Share of players with a synced collection, since 
+ result(s) waiting for the other players of the fight.
+Lv 
+Checking...Refresh
+Could not reach the online service. Your answer was not sent.Your answer could not be sent. Try again later.
+Not available right nowConnecting...
+Testing...Run test
+ more players are not shown.
+This folder is empty.No .pkg files or folders here.No matching files or folders here.
+Restore...Import...
+Valid saveThis save cannot be used
+Decrypted using PARAM.PFDAlready decrypted. PARAM.PFD is optional.
+Replace the selected save with the converted PS3 save?Replace the selected save with the imported SAVE0.DAT?
+Delete backupRestore
+Update check failedUpdate failed

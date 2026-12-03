@@ -3,8 +3,8 @@
   "upstream_author": "saulob",
   "upstream_license": "GPL-2.0",
   "based_on_version": "v1.6.1",
-  "based_on_commit": "dd028cb",
-  "based_on_date": "2026-11-20",
+  "based_on_commit": "7800f15",
+  "based_on_date": "2026-12-03",
   "also_compatible": [
     "v1.2.0",
     "v1.3.0",
@@ -13,7 +13,8 @@
     "v1.5.1"
   ],
   "translation": "zh-CN",
-  "language_pack_entries": 1326,
+  "language_pack_entries": 1793,
+  "ui_catalog_source": "saulob/dragons-crown-pro-pc@v1.6.1:launcher/localization/pt_br_ui_text.cpp + launcher/**/* 的 Tr()/TrValue() 调用点",
   "license": "GPL-2.0",
   "note": "非官方项目。本仓库不含游戏本体、不含上游 exe，只提供界面译文与一个本地补丁脚本。"
 }

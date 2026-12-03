@@ -208,7 +208,7 @@ Lets new characters choose whether to begin the tutorial	让新角色自行选�
 Allow overlay programs	允许覆盖层
 For programs that draw over games (recording, chat, store and performance overlays). On, PLAY starts the game as a separate program from this launcher, so they can attach to it cleanly. Off starts the game the usual way.	供游戏覆盖层程序使用（录屏、聊天、商店、性能悬浮窗）。开启时「开始游戏」会把游戏作为独立程序启动，便于它们正常挂载；关闭时按通常方式启动。
 Off	关
-On	On
+On	开
 Hidden	隐藏
 Shown	显
 At startup	启动时
@@ -504,7 +504,7 @@ No .pkg files or folders here.	没有 .pkg 文件或目录
 ../  (parent folder)	../  (上级目录)
 Choose the .pkg file. Controller: D-pad to move, A to choose, B to cancel.	选择 .pkg 文件。手柄：十字键移动，A 选择，B 取消。
 Program folder	程序目录
-Home	Home
+Home	主页
 Downloads	下载
 Desktop	桌面
 Documents	文档
@@ -1331,3 +1331,470 @@ Enemies Defeated	击败敌人
 Enemies the game counts as defeated by the character.	游戏判定为该角色击败的敌人。
 Critical Hits	暴击次数
 Hits the game itself marked as critical.	游戏自身标记为暴击的攻击。
+. The USA 1.01, Japanese 1.02 and 1.03 and Asia/Hong Kong 1.02 updates are installed over their respective 1.00 base packages. The game is prepared in the game folder next to the program (about 6 GB). The game itself is not included. Reinstalling keeps your saves and settings.	。美版 1.01、日版 1.02/1.03 与亚/港版 1.02 升级补丁需分别装在对应的 1.00 基础版上。游戏会在程序旁的 game 文件夹准备（约 6 GB）。不含游戏本体。重装会保留存档和设置。
+Vulkan is not available on this system	本机不支持 Vulkan
+Graphics card detection is off in software recovery mode	软件恢复模式下已关闭显卡检测
+Graphics card detection was skipped (it did not finish last time)	显卡检测已跳过（上次未完成）
+From PKG...	从 PKG 导入...
+From PKG file...	从 PKG 文件导入...
+Select your Dragon's Crown Pro extracted update folder	请选择《龙之皇冠 Pro》解包后的升级补丁文件夹
+Select your Dragon's Crown Pro update package	请选择《龙之皇冠 Pro》升级补丁包
+Open the update folder with eboot.bin and sce_sys, then select it.	请打开含 eboot.bin 与 sce_sys 的升级文件夹并选择。
+Remove this version	移除此版本
+Remove this version?	要移除此版本吗？
+Cannot remove this version	无法移除此版本
+{version} is required by the following installed updates:	以下已安装升级补丁依赖 {version}：
+Remove these updates first.	请先移除这些升级补丁。
+Are you sure you want to remove {version}?	确定要移除 {version} 吗？
+Only this installed version will be removed.	只会移除这一个已安装版本。
+Your saves and settings will be kept.	存档和设置会保留。
+{version} will become the active version.	{version} 将成为当前版本。
+The launcher will return to Install game.	启动器将返回「安装游戏」。
+The remaining versions need to be reinstalled before you can play.	剩余版本需要重新安装后才能开玩。
+Close the game before changing the installed game versions.	请先关闭游戏，再更换已安装版本。
+The active game is a complete package that already includes version	当前游戏是完整包，已包含版本
+Auto picks the best renderer and Vulkan version this system supports. Vulkan 1.3 is the standard renderer for modern graphics cards. Vulkan 1.2 and 1.1 are experimental modes for older graphics cards and drivers: they can be slower and still need specific hardware features, so not every Vulkan 1.2 or 1.1 card can run them. OpenGL is an experimental alternative that renders only part of the game's features. A choice other than Auto is used as is: when it cannot run, the game says what is missing. Takes effect the next time the game starts.	自动模式会挑选本机支持的最佳渲染器和 Vulkan 版本。Vulkan 1.3 是现代显卡的标准渲染器；Vulkan 1.2/1.1 面向老显卡与驱动的实验模式，可能更慢且仍依赖特定硬件功能，并非所有显卡都支持。OpenGL 为实验性备选，只能呈现部分游戏效果。手动选择会原样使用；若无法运行，游戏会提示缺少什么。下次启动游戏生效。
+OpenGL (Experimental)	OpenGL（实验性）
+Auto picks the best renderer and Vulkan version this system supports. Vulkan 1.3 is the standard renderer for modern graphics cards. Vulkan 1.2 and 1.1 are experimental modes for older graphics cards and drivers: they can be slower and still need specific hardware features, so not every Vulkan 1.2 or 1.1 card can run them. OpenGL and Direct3D 11 are experimental alternatives that render only part of the game's features. A choice other than Auto is used as is: when it cannot run, the game says what is missing. Takes effect the next time the game starts.	自动模式会挑选本机支持的最佳渲染器和 Vulkan 版本。Vulkan 1.3 是现代显卡的标准渲染器；Vulkan 1.2/1.1 面向老显卡与驱动的实验模式，可能更慢且仍依赖特定硬件功能，并非所有显卡都支持。OpenGL 与 Direct3D 11 为实验性备选，只能呈现部分游戏效果。手动选择会原样使用；若无法运行，游戏会提示缺少什么。下次启动游戏生效。
+Direct3D 11 (Experimental)	Direct3D 11（实验性）
+Vulkan 1.2 (Experimental)	Vulkan 1.2（实验性）
+Vulkan 1.1 (Experimental)	Vulkan 1.1（实验性）
+Auto (Recommended)	自动（推荐）
+(not supported)	（不支持）
+Auto uses %s on this graphics card.	本机自动模式使用 %s。
+This graphics card cannot use %s. Missing: %s.	本显卡无法使用 %s。缺少：%s。
+60 FPS is the original game rate. 30 shows every second frame. 120 and faster draw extra frames between the game's own on supported game builds: game speed, animation timing and online play stay as they were, and characters, scenery and the camera move more smoothly. 144 and 165 draw 120, Unlimited up to 240, as far as the display allows with VSync on. They need more CPU and GPU power. 90, and game builds without support, show the last frame again instead. Applies the next time the game starts.	60 FPS 是游戏原始帧率；30 每隔一帧显示一次。支持的版本里，120 及以上会补画额外帧：游戏速度、动画时序和联机判定不变，角色、场景与镜头更顺滑。144/165 按 120 处理，无限制最高 240，仍受显示器与垂直同步限制；会更吃 CPU/GPU。90 以及不支持高刷的版本改为重复上一帧。下次启动游戏生效。
+moved from	迁移自
+Lets the game's own Online menu create and join rooms. Players meet in the lobby; the game itself runs directly between your PCs. With Leaderboard Participation on, your Online name and eligible results can appear in the public Leaderboards.	让游戏自带的联机菜单创建和加入房间。玩家在大厅集合，游戏本体在电脑之间直连。开启排行榜参与后，你的联机名与符合条件的结果可能出现在公开排行榜。
+Relay fallback	中继回退
+Open the folder with eboot.bin, sce_module and sce_sys, then select it. Controller: D-pad to move, A to open, B to cancel.	请打开含 eboot.bin、sce_module 与 sce_sys 的文件夹并选择。手柄：方向键移动，A 打开，B 取消。
+Sends your Boss Battle results (boss, class, level, difficulty, outcome, fight time and integrity) to the community server, also without Online Play. No save, inventory or name is sent, and these statistics are never shown in public rankings: the Leaderboards come from Online Play. Off discards results not sent yet. Applies at the next game start.	即使不开联机，也会把头目战结果（头目、职业、等级、难度、胜负、用时与完整性）发给社区服务器。不会发送存档、物品栏或名字，这些数据也不会出现在公开排名中；排行榜数据来自联机。关闭会丢弃尚未发送的结果。下次启动游戏生效。
+Adds Boss Battle to the Dragon's Haven Inn menu, after Report adventurers. Applies the next time the Inn menu opens. Fights there never change campaign progress. Online, only the host needs this option; guests with a compatible version join automatically.	在「冒险者汇报」之后把头目战加入龙之溪谷酒馆菜单。下次打开酒馆菜单生效。此处战斗不会改变剧情进度。联机时只需房主开启，版本兼容的客人会自动加入。
+View / Back + R3	查看/返回 + R3
+View / Back + L3	查看/返回 + L3
+L1 + R3	L1 + R3
+R1 + L3	R1 + L3
+Return to tavern	返回酒馆
+Fight this boss with the party prepared in the Inn. Campaign progress does not change.	用酒馆里组好的队伍挑战此头目。剧情进度不会改变。
+Pending: not yet confirmed in game. The fight, the victory and the return to the Inn still need a full run.	待验证：尚未在游戏中确认。开战、胜利与返回酒馆仍需完整实测。
+This boss cannot be started now.	此头目目前无法开启。
+60 FPS is the original game rate. 120 and faster draw extra frames between the game's own on supported game builds; game speed and animation timing do not change. 90 shows the last frame again.	60 FPS 是游戏原始帧率。支持的版本里 120 及以上会补画额外帧，游戏速度与动画时序不变。90 为重复上一帧。
+Auto picks the best renderer and Vulkan version. Vulkan 1.3 is the standard renderer; Vulkan 1.2 and 1.1 are experimental modes for older cards and drivers, can be slower and need specific hardware features. OpenGL is experimental and renders only part of the game.	自动模式挑选最佳渲染器与 Vulkan 版本。Vulkan 1.3 为标准渲染器；1.2/1.1 面向老显卡与驱动的实验模式，可能更慢且依赖特定硬件功能。OpenGL 为实验性，只能呈现部分游戏效果。
+Auto picks the best renderer and Vulkan version. Vulkan 1.3 is the standard renderer; Vulkan 1.2 and 1.1 are experimental modes for older cards and drivers, can be slower and need specific hardware features. OpenGL and Direct3D 11 are experimental and render only part of the game.	自动模式挑选最佳渲染器与 Vulkan 版本。Vulkan 1.3 为标准渲染器；1.2/1.1 面向老显卡与驱动的实验模式，可能更慢且依赖特定硬件功能。OpenGL 与 Direct3D 11 为实验性，只能呈现部分游戏效果。
+Awaiting player test	等待玩家实测
+Progression	进度
+Equipment	装备
+Select save	选择存档
+DATA slot	DATA 槽位
+The three DATA records inside SAVE0.DAT. Gold belongs to the DATA slot, not to a character.	SAVE0.DAT 内的三条 DATA 记录。金币属于 DATA 槽位，不属于某个角色。
+The gold of this DATA slot, up to 99,999,999.	此 DATA 槽位的金币，上限 99,999,999。
+Import and Backup	导入与备份
+Select a Dragon's Crown save	选择《龙之皇冠》存档
+Save files	存档文件
+Import rejected	导入被拒绝
+Import folder	导入文件夹
+Import folder...	导入文件夹...
+Select a savedata folder	选择 savedata 文件夹
+Detected source	识别到的来源
+Confirm Import	确认导入
+Select a save first.	请先选择存档。
+Import failed	导入失败
+Save imported.	存档已导入。
+Copy this save into the backup folder, dated and never overwritten.	把此存档复制到备份文件夹，按日期命名且永不覆盖。
+Backups are stored in the user folder, under save_backups.	备份放在用户文件夹的 save_backups 下。
+No backups yet.	暂无备份。
+Restore backup	还原备份
+Restores a dated backup over the selected save, backing up the current one first.	用按日期命名的备份覆盖所选存档，并先备份当前存档。
+Choose a backup	选择备份
+Restore failed	还原失败
+Backup restored.	备份已还原。
+Select a save and DATA slot first.	请先选择存档和 DATA 槽位。
+Selecting a character never writes to the save.	选择角色不会写入存档。
+Choose a character	选择角色
+No character selected.	未选择角色。
+Class	职业
+Skill points available to spend.	可分配的技能点。
+Gold belongs to this save data	金币属于这份存档数据
+Stats	属性
+Current hit points; at most the maximum.	当前生命值，不能超过上限。
+Maximum hit points.	生命值上限。
+STR (Strength)	STR（力量）
+CON (Constitution)	CON（体质）
+DEX (Dexterity)	DEX（敏捷）
+INT (Intelligence)	INT（智力）
+MGR (Magic Resistance)	MGR（魔抗）
+LUC (Luck)	LUC（幸运）
+Difficulty	难度
+Difficulty belongs to this character and can be changed here	难度属于此角色，可在此修改
+Normal	普通
+Hard	困难
+Owned by	归属
+Difficulty, story progress, the Labyrinth of Chaos and the Tower of Mirages are shown as they become proven. Gold is edited under Save; it belongs to the DATA slot.	难度、剧情进度、混沌迷宫与幻影之塔会在确认后显示。金币请在存档页修改，它属于 DATA 槽位。
+Equipment and inventory are read-only in this version. Editing them safely needs the full item-record layout, which is not yet proven.	此版本装备和物品栏只读。要安全编辑，需要先完整确认物品记录结构。
+Some saved looks could not be read; the others were kept. Apply Changes keeps a copy of the old file first.	部分已保存外观无法读取，其余已保留。点「应用改动」会先保留旧文件副本。
+Saved looks could not be read. You can still edit; to save, keep a copy of the old file and start new looks.	已保存外观无法读取。仍可编辑；要保存请先保留旧文件副本并新建外观。
+Keep a Copy and Start New	保留副本并新建
+A copy of the old looks was kept. Apply Changes saves the new ones.	已保留旧外观副本。点「应用改动」会保存新外观。
+Could not keep a copy of the old looks; nothing was changed.	无法保留旧外观副本，未做任何改动。
+Saved looks could not be opened, so changes to them cannot be saved now.	无法打开已保存外观，因此当前无法保存对其改动。
+Saved looks could not be read. Use Keep a Copy and Start New on the Appearance page, then Apply Changes.	已保存外观无法读取。请在外观页选择「保留副本并新建」，再点「应用改动」。
+Saved looks could not be opened, so the changes were not saved.	无法打开已保存外观，改动未保存。
+This look keeps a costume from another launcher version. Edits here change the original outfit.	此外观保留着其他启动器版本的服装。在此修改会改动原始套装。
+Hood Style	兜帽样式
+Hood Style is unavailable for this Wizard model.	此法师模型不支持兜帽样式。
+Original	原始
+Accent	点缀色
+Compatible with PS4, PS3 and PS Vita saves.	兼容 PS4、PS3 与 PS Vita 存档。
+Import a complete save folder.	请导入完整存档文件夹。
+Color	颜色
+Visibility	可见性
+Loading Bug Report...	正在加载反馈报告...
+Crash report	崩溃报告
+sent as a file, not shown here	已作为文件发送，此处不显示
+Loading Trophies...	正在加载奖杯...
+bytes	字节
+Different version	版本不同
+Read error	读取错误
+Writes SAVE0.DAT after making a backup.	先备份再写入 SAVE0.DAT。
+Restores the saved values.	还原已保存的数值。
+Apply or discard the pending changes first.	请先应用或放弃未保存的改动。
+No installed game build was found. Install the game first; every title's saves are listed below.	未找到已安装的游戏版本。请先安装游戏；下方仍列出各版本的存档。
+Apply or discard the pending changes to switch build.	请先应用或放弃未保存的改动，再切换版本。
+Version	版本
+Prepared image	已准备的镜像
+Language archive	语言归档
+Executable	可执行文件
+No save was found for this build's title. Start the game once, or import a save below.	未找到此版本对应的存档。请先开一次游戏，或在下方导入存档。
+Saves of this build's title. SAVEDATA00 is the folder the game keeps SAVE0.DAT in.	此版本对应的存档。SAVEDATA00 是游戏存放 SAVE0.DAT 的文件夹。
+Save path	存档路径
+Savedata folder	Savedata 文件夹
+CRC32	CRC32
+SAVE0.DAT size	SAVE0.DAT 大小
+This save is not valid. Restore a backup or import a save below.	此存档无效。请还原备份或在下方导入存档。
+DATA Slot	DATA 槽位
+DATA 1 to 3 are the three records inside SAVE0.DAT. They are not the SAVEDATA folders.	DATA 1–3 是 SAVE0.DAT 内的三条记录，不是 SAVEDATA 文件夹。
+Gold belongs to the DATA slot, not to a character.	金币属于 DATA 槽位，不属于角色。
+Primary character	主要角色
+Each class is painted in five colors. A color changes hair, skin, clothing and armor together; it is the same color the game's Edit character screen sets.	每个职业有五种配色。换色会同时改变头发、皮肤、服装和防具，与游戏内「编辑角色」界面设置的颜色一致。
+Saves	存档
+CRC	CRC
+Invalid	无效
+This save cannot be imported.	此存档无法导入。
+the source is the selected save itself	来源就是所选存档本身
+the source is identical to the selected save	来源与所选存档完全相同
+the selected save is no longer valid	所选存档已失效
+the selected save changed on disk since it was loaded	所选存档载入后已在磁盘上改变
+the import was planned for another save	此导入计划针对另一个存档
+the import was not inspected successfully	未能成功检查导入内容
+could not back up the destination save before importing	导入前无法备份目标存档
+the imported save did not read back identically	导入后的存档回读不一致
+could not write the temporary copy	无法写入临时副本
+temporary copy did not reopen identically	临时副本重新打开后不一致
+write refused: %s	写入被拒绝：%s
+could not replace the save: %s	无法替换存档：%s
+reopened save failed validation: %s	重新打开的存档校验失败：%s
+unexpected size %s	大小异常：%s
+missing DCSD magic	缺少 DCSD 标识
+CRC mismatch: %s	CRC 不匹配：%s
+Open the folder, then select it. Controller: D-pad to move, A to open, B to cancel.	请打开文件夹并选择。手柄：方向键移动，A 打开，B 取消。
+The save changed on disk since the Editor loaded it, so the changes were not written. The Editor reloaded the save.	编辑器载入后存档已在磁盘上改变，因此改动未写入。编辑器已重新载入存档。
+Format	格式
+SAVE0.DAT	SAVE0.DAT
+Yes	是
+No	否
+The character's level. Press Enter to confirm a typed value.	角色等级。输入后按回车确认。
+A character has an invalid appearance value. Fix it on the Editor page first.	某角色的外观数值无效。请先在编辑页修正。
+SAVE0.DAT did not pass PS3 plaintext validation. If it is encrypted, include its matching PARAM.PFD. A valid decrypted save can be imported without it.	SAVE0.DAT 未通过 PS3 明文校验。若已加密，请连同对应的 PARAM.PFD 一起提供；已正确解密的存档无需此文件。
+Decryption requires a supported Dragon's Crown PS3 save directory name.	解密需要受支持的《龙之皇冠》PS3 存档目录名。
+SAVE0.DAT failed the integrity check against PARAM.PFD. Check that the two files come from the same unmodified save.	SAVE0.DAT 与 PARAM.PFD 的完整性校验失败。请确认两文件来自同一份未修改的存档。
+SAVE0.DAT decryption could not be completed.	无法完成 SAVE0.DAT 解密。
+SAVE0.DAT has an unexpected size for a Dragon's Crown PS3 save.	SAVE0.DAT 大小不符合《龙之皇冠》PS3 存档。
+The PS3 plaintext checksum in SAVE0.DAT is invalid.	SAVE0.DAT 中的 PS3 明文校验和无效。
+SAVE0.DAT is missing the expected Dragon's Crown PS3 plaintext header.	SAVE0.DAT 缺少预期的《龙之皇冠》PS3 明文头。
+SAVE0.DAT could not be identified as a supported Dragon's Crown PS3 save.	无法将 SAVE0.DAT 识别为受支持的《龙之皇冠》PS3 存档。
+Unsupported PS3 save layout. Supported layout versions: 36 and 38.	不支持的 PS3 存档布局。支持布局版本：36 和 38。
+detected layout version %s	检测到布局版本 %s
+layout version %s with an unexpected header	布局版本 %s 的文件头异常
+layout version %s with an unexpected save structure	布局版本 %s 的存档结构异常
+The converted save failed Dragon's Crown Pro validation.	转换后的存档未通过《龙之皇冠 Pro》校验。
+For an encrypted save, keep the matching PARAM.PFD in the same folder as SAVE0.DAT.	加密存档请将对应的 PARAM.PFD 与 SAVE0.DAT 放在同一文件夹。
+backup	备份
+backups	备份
+Edit Inventory	编辑物品栏
+Item	物品
+Items	物品
+Other	其他
+All	全部
+Rank	排名
+This character and DATA slot have no items.	此角色与 DATA 槽位没有物品。
+Finish or correct the number you are typing before applying.	请先完成或修正正在输入的数字，再应用。
+The editor values and the item are out of sync; nothing was saved.	编辑数值与物品不同步，未保存任何改动。
+An inventory change is not valid and was not saved.	物品栏改动无效，未保存。
+Unknown item %s	未知物品 %s
+Unknown modifier %s	未知词条 %s
+Special item (%s)	特殊物品（%s）
+All regions	所有地区
+Choose the file. Controller: D-pad to move, A to choose, B to cancel.	请选择文件。手柄：方向键移动，A 选择，B 取消。
+Current save	当前存档
+Dragon's Crown save (.DAT)	《龙之皇冠》存档（.DAT）
+Dragon's Crown save or archive (.DAT, ZIP)	《龙之皇冠》存档或压缩包（.DAT、ZIP）
+From	来源
+Present	存在
+Save backup (.DAT)	存档备份（.DAT）
+Showing {shown} of {total} backups	显示 {shown}/{total} 份备份
+There is no SAVE0.DAT here, but there are several .DAT files. Choose the one file to import instead.	此处没有 SAVE0.DAT，但有多个 .DAT 文件。请改选单个文件导入。
+This backup is not a single save file.	此备份不是单个存档文件。
+Unknown region	未知地区
+Japan	日本
+Europe	欧洲
+Asia	亚洲
+Asia/Hong Kong	亚洲/香港
+Korea	韩国
+Search	搜索
+Sort	排序
+Bag	行囊
+THE KINGDOM SO FAR	王国至此
+RIGHT NOW	此刻
+LAST 30 DAYS	最近 30 天
+Players online now	当前在线玩家
+Players playing online	正在联机玩家
+Open online games	开放中的联机房间
+Peak players today	今日峰值玩家
+TODAY	今日
+Online sessions today	今日联机次数
+Online games created today	今日创建房间
+Players joined today	今日加入玩家
+Multiplayer sessions	多人游玩次数
+Online sessions since launch	上线以来联机次数
+Players since launch	上线以来玩家数
+MOST PLAYED CLASSES	最热门职业
+ONLINE LOBBY	联机大厅
+INSTALL GAME	安装游戏
+MANAGE GAME	管理游戏
+Live statistics unavailable	实时统计不可用
+Downloads come from GitHub releases. Multiplayer numbers are anonymous aggregate statistics from the online service.	下载数来自 GitHub Releases；联机人数来自在线服务的匿名汇总统计。
+Could not record the characters' integrity; nothing was applied.	无法记录角色完整性，未应用任何改动。
+This online service accepts only characters never used with gameplay cheats or gameplay Editor changes (the Inventory Editor and the Character Editor's level, HP, gold, skill points, attributes and difficulty). The Saves page shows each character's integrity.	此联机服务只接受从未使用游戏金手指或角色编辑改动（物品栏编辑器，以及角色编辑器的等级、生命、金币、技能点、属性和难度）的角色。存档页会显示每个角色的完整性。
+This online service accepts only characters whose integrity is known, and it could not be read for the characters in play. The Saves page shows each character's integrity.	此联机服务只接受完整性已知的角色，但无法读取当前出场角色的完整性。存档页会显示每个角色的完整性。
+This online service accepts only clean characters.	此联机服务只接受干净角色。
+Gameplay cheats or gameplay Editor changes were used with the characters in play.	当前出场角色使用过游戏金手指或角色编辑改动。
+This game could not report the integrity of the characters in play.	游戏无法报告当前出场角色的完整性。
+Changes apply at once. The Trophy Key and the trophy list are on the launcher's Trophies page.	改动立即生效。奖杯钥匙与奖杯列表见启动器「奖杯」页。
+Trophy Notifications	奖杯通知
+Notification Position	通知位置
+Notification Duration	通知时长
+Notification Size	通知大小
+Notification Sound	通知音效
+Notification Volume	通知音量
+Shows a notification with the trophy's icon, name and grade when you earn one.	获得奖杯时显示带图标、名称与等级的通知。
+Shows a notification with the trophy's icon, name and grade while you play, when you earn one.	游戏中获得奖杯时显示带图标、名称与等级的通知。
+The corner or edge of the screen where trophy notifications appear.	奖杯通知出现在屏幕的哪个角落或边缘。
+How long each trophy notification stays on screen, including its animation.	每条奖杯通知在屏幕上停留多久，含动画时间。
+How long each notification stays on screen, including its animation.	每条通知在屏幕上停留多久，含动画时间。
+The size of trophy notifications.	奖杯通知的大小。
+Plays a short chime when a trophy notification appears.	奖杯通知出现时播放短提示音。
+The chime's volume, separate from the game's own volume.	提示音音量，与游戏自身音量独立。
+Test Trophy Notification	测试奖杯通知
+Shows a sample notification and its sound. Left and right choose the grade; A or Enter shows it. Nothing is unlocked or saved.	显示示例通知与音效。左右选择等级，A 或回车播放。不会解锁或保存任何内容。
+Test notification shown.	已显示测试通知。
+Trophy Notifications are Off.	奖杯通知已关闭。
+All Four	四角全显
+Top Right	右上
+Top Left	左上
+Top Center	上方居中
+Bottom Right	右下
+Bottom Left	左下
+Bottom Center	下方居中
+Preview Notification	预览通知
+Shows a sample notification and its sound here. Nothing is unlocked or saved, and trophy progress is never read.	在此显示示例通知与音效。不会解锁或保存任何内容，也不会读取奖杯进度。
+Restore Defaults	恢复默认
+Puts the trophy notification settings back to their defaults.	把奖杯通知设置恢复为默认值。
+Put the trophy notification settings back to their defaults?	要把奖杯通知设置恢复为默认值吗？
+Trophy notification settings restored.	奖杯通知设置已恢复。
+Trophy earned!	奖杯达成！
+Bronze Trophy (Preview)	铜奖杯（预览）
+Silver Trophy (Preview)	银奖杯（预览）
+Gold Trophy (Preview)	金奖杯（预览）
+Platinum Trophy (Preview)	白金奖杯（预览）
+Clean Play Only	仅干净游玩
+Leaderboards are part of Online Play	排行榜属于联机功能
+Go to Online	前往联机
+Cannot reach the online service right now.	当前无法连接联机服务。
+This online service does not offer Leaderboards yet.	此联机服务暂不提供排行榜。
+Boss Battle Parties	头目战队伍
+Ranked Players	排名玩家
+Fight All	挑战全部
+Fastest Clear	最快通关
+Most Clears	最多通关
+Best Progress	最佳进度
+Period	周期
+Play Mode	游玩模式
+Scope	范围
+Boss	头目
+This Week	本周
+This Month	本月
+All Time	历史全部
+All Classes	全部职业
+All Difficulties	全部难度
+All Modes	全部模式
+All Bosses	全部头目
+Solo	单人
+Solo with NPCs	单人与 NPC
+Local Co-op	本地合作
+Online Co-op	联机合作
+Global	全球
+Harpy	哈比
+Wyvern	飞龙
+Doom Beetle	毁灭甲虫
+Golem	魔像
+Gazer	凝视者
+Pirates	海盗
+Minotaur	米诺陶
+Vampire	吸血鬼
+Warlock	术士
+Medusa	美杜莎
+Wraith	幽魂
+Killer Rabbit	杀人兔
+Kraken	海妖
+Cyclops	独眼巨人
+Chimera	奇美拉
+Gargoyle Gate	石像鬼之门
+Red Dragon	红龙
+Arch Demon	大恶魔
+Ancient Dragon	古龙
+Demon Lord	魔王
+Player	玩家
+Wins	胜场
+Time	时间
+Date	日期
+Clears	通关
+The online service did not answer.	联机服务未响应。
+Retry	重试
+%s ranked players	%s 名排名玩家
+Players Online	在线玩家
+Players in Boss Battle	头目战玩家
+Most Defeated Bosses	击败最多头目
+Most Played Classes	最常玩职业
+No data yet.	暂无数据。
+attempts	挑战次数
+wins	胜场
+Online Name	联机名
+Best Boss Time	头目最佳时间
+Local Records	本地记录
+Local Best	本地最佳
+Ranked Best	排名最佳
+Trophy Collection	奖杯收藏
+The trophy list is not available: see the Trophies page.	奖杯列表不可用，请查看奖杯页。
+View Trophies	查看奖杯
+Clean	干净
+Ineligible Party Member	队伍成员不符合资格
+Unsupported Game Version	不支持的游戏版本
+Time not ranked: Native High Refresh Rate timing is not verified yet	计时不参与排名：原生高刷新率时序尚未验证
+%s matches	%s 条结果
+%s result(s) waiting for the other players of the fight.	%s 条结果正在等待同场其他玩家。
+Trying again in %s s	%s 秒后重试
+Share of players with a synced collection, since %s	自 %s 起同步收藏的玩家占比
+Trophy %s	奖杯 %s
+All 20 Bosses Clears	全 20 头目通关
+Average Completion	平均完成度
+Best time against one boss, at one difficulty and play mode.	在单一头目、单一难度与游玩模式下的最佳时间。
+Boss Battle Difficulties	头目战难度
+Boss Battle figures come from shared statistics, cheats included; ranked counts are clean only.	头目战数据来自共享统计，包含金手指；排名计数只统计干净角色。
+Boss Wins	头目胜场
+Clean Boss Battle wins.	干净角色的头目战胜场。
+Clear search	清除搜索
+Competitive Leaderboards show eligible results earned with clean characters. Gold Held uses shared resources' eligibility.	竞技排行榜只显示干净角色取得的合规结果。持有金币采用共享资源的合规判定。
+Connection failed	连接失败
+Enable Leaderboard Participation to compete and view global rankings	开启排行榜参与即可竞技并查看全球排名
+Enable Participation	开启参与
+Every result on this PC, cheats included. Only eligible results rank.	本机全部结果，包含金手指；只有合规结果参与排名。
+Leaderboard Participation	排行榜参与
+Leaderboard participation is disabled	排行榜参与已关闭
+Most Earned Trophies	获得最多奖杯
+No player matches this search.	没有玩家符合此搜索。
+No ranked players yet.	暂无排名玩家。
+None of your friends is ranked here yet.	你的好友暂未上榜。
+Results not ranked:	结果未排名：
+On: your Online name, eligible results including combat statistics, and trophy collection appear in the public Leaderboards, and you can see them. Off: you are removed from every public board and cannot view them; your records are kept for when you turn it on again.	开启：你的联机名、合规结果（含战斗统计）和奖杯收藏会出现在公开排行榜，你也能查看。关闭：你会从所有公开榜单移除且无法查看；记录会保留，重新开启后恢复。
+Online Play is off	联机功能已关闭
+Online Play is required to participate in the Leaderboards	参与排行榜需要开启联机功能
+Platinum Players	白金玩家
+Players	玩家
+Ranked Boss Wins	头目战排名胜场
+Rarest Trophies	最稀有奖杯
+Search player	搜索玩家
+Server unavailable	服务器不可用
+Shared collections, older trophies included	共享收藏，含旧奖杯
+The installed game's trophy list is needed	需要已安装游戏的奖杯列表
+The online service cannot be reached right now.	当前无法连接联机服务。
+This online service needs an update for this tab.	此联机服务需要更新才能使用该标签页。
+Too many requests	请求过于频繁
+Top 10 Most Earned Trophies	获得奖杯前十
+Top Trophies	高阶奖杯
+Total	总计
+Trophies Shared	已共享奖杯
+Trophy Hunters	奖杯猎人
+Trying again...	正在重试...
+Unsupported server version	不支持的服务器版本
+Update failed. Showing the last data.	更新失败，显示上次的数据。
+Updating...	正在更新...
+With Leaderboard Participation on, your Online Name, eligible results (stages, level, classes, Boss Battle and combat statistics and other competitive results), your characters' names, classes and levels, your Gold Held and your trophy collection appear in public Leaderboards. Results from before you confirm are never published.	开启排行榜参与后，你的联机名、合规结果（关卡、等级、职业、头目战、战斗统计及其他竞技结果）、角色名/职业/等级、持有金币和奖杯收藏会出现在公开排行榜。确认之前的结果不会发布。
+Combat Statistics	战斗统计
+HP lost to hits in every stage played solo, in local co-op or online.	单人、本地合作或联机游玩各关卡中因受击损失的 HP。
+No combat statistics available.	暂无战斗统计。
+Competitive combat records are unavailable.	竞技战斗记录不可用。
+Not enough gameplay data yet	游戏数据不足
+Total Damage Dealt	总造成伤害
+Statistic	统计项
+Local	本地
+Competitive	竞技
+Local: every stage this PC played, whatever the character's integrity. Competitive: what this character did while it and the session were clean, published to the Leaderboards. Healing Done is not tracked.	本地：本机游玩过的所有关卡，不看角色完整性。竞技：该角色与场次均为干净时取得的成绩，会发布到排行榜。不统计治疗量。
+Only clean characters qualify for competitive Leaderboards.	只有干净角色才有资格进入竞技排行榜。
+Names, colors and appearance changes are safe.	改名、换色和外观改动都是安全的。
+Applying these changes will make this character ineligible for future competitive Leaderboard results.	应用这些改动会使此角色失去未来竞技排行榜资格。
+Applying these changes will make the shared Gold Held balance ineligible.	应用这些改动会使共享的持有金币失去资格。
+You can keep playing with this character, including multiplayer where the server allows it.	你仍可继续使用此角色，包括服务器允许的联机玩法。
+Appearance changes do not affect Leaderboard eligibility.	外观改动不影响排行榜资格。
+Gameplay edits affect Leaderboard eligibility, not online play.	游戏性改动影响排行榜资格，不影响联机游玩。
+Safe to edit	可安全修改
+Gameplay edits affect competitive Leaderboards, but do not prevent normal or online play.	游戏性改动会影响竞技排行榜，但不妨碍普通或联机游玩。
+Name and appearance changes are always safe.	改名与外观改动始终安全。
+Affects ranking eligibility	影响排名资格
+Name changes do not affect Leaderboard eligibility.	改名不影响排行榜资格。
+Level edits affect future competitive results.	等级改动会影响未来的竞技成绩。
+Skill point edits affect future competitive results.	技能点改动会影响未来的竞技成绩。
+HP edits affect future competitive results.	生命值改动会影响未来的竞技成绩。
+Attribute edits affect future competitive results.	属性改动会影响未来的竞技成绩。
+Difficulty edits affect future competitive results.	难度改动会影响未来的竞技成绩。
+Equipment edits affect future competitive results for this character.	装备改动会影响此角色未来的竞技成绩。
+Gold is shared by every character in this DATA slot; editing it affects only the Gold Held Leaderboard.	金币由此 DATA 槽位的所有角色共享；修改只影响持有金币排行榜。
+This server requires clean characters. Check Character Integrity on the Saves page.	此服务器要求干净角色。请在存档页查看角色完整性。
+Gameplay edits and cheats affect future results for that character. Multiplayer follows the server's rules.	游戏性改动和金手指会影响该角色未来的成绩。联机遵循服务器规则。
+Favorite Class:	最爱职业：
+Levels from each player's synced saves, All Time. A character ranks with the level it reached while its save was clean.	历史全部：来自各玩家同步存档的等级。角色以存档保持干净时达到的等级参与排名。
+Online service version %s	联机服务版本 %s
+Needed: %s	需要：%s
+Search player or character	搜索玩家或角色
+Total Characters	角色总数
+Ranked Characters	排名角色
+Most Played Class	最常玩职业
+Lv %s	Lv %s
+Reading...	读取中...
+Online play stays available. Each character ranks on the competitive Leaderboards on its own integrity; an edited character never keeps the others out. The Saves page shows each save's characters.	联机仍然可用。每个角色按各自完整性参与竞技排名；被改过的角色不会连累其他角色。存档页会显示每份存档的角色。
+%s ranked player	%s 名排名玩家
+%s ranked character	%s 名排名角色
+%s ranked characters	%s 名排名角色
+%s match	%s 条结果
+Based on %s synced collection	基于 %s 份同步收藏
+Based on %s synced collections	基于 %s 份同步收藏
+%s player	%s 名玩家
+%s players	%s 名玩家
+Not enough data yet	数据不足
+Show Me	显示我
+You are not ranked in this category yet	你在此分类中尚未上榜
+No matches	没有匹配结果
+Searching...	搜索中...
+Percentage of stages played with each class	各职业游玩关卡占比
+Percentage of characters created for each class	各职业创建角色占比
+MOST CREATED CLASSES	创建最多职业
+Most Played Bosses	最常挑战头目
