@@ -2,17 +2,18 @@
   "upstream": "https://github.com/saulob/dragons-crown-pro-pc",
   "upstream_author": "saulob",
   "upstream_license": "GPL-2.0",
-  "based_on_version": "v1.5.1",
+  "based_on_version": "v1.6.1",
   "based_on_commit": "dd028cb",
   "based_on_date": "2026-11-20",
   "also_compatible": [
     "v1.2.0",
     "v1.3.0",
     "v1.4.0",
-    "v1.4.1"
+    "v1.4.1",
+    "v1.5.1"
   ],
   "translation": "zh-CN",
-  "language_pack_entries": 1168,
+  "language_pack_entries": 1326,
   "license": "GPL-2.0",
   "note": "非官方项目。本仓库不含游戏本体、不含上游 exe，只提供界面译文与一个本地补丁脚本。"
 }

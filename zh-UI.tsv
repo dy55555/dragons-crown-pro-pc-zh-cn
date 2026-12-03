@@ -976,7 +976,7 @@ Choose the PS3 save folder (SAVE0.DAT and PARAM.PFD)	选择 PS3 存档文件夹�
 Choose the folder holding SAVE0.DAT	选择含 SAVE0.DAT 的文件夹
 Choose a SAVE0.DAT or an archive of a PS4 save	选择 SAVE0.DAT 或 PS4 存档压缩包
 Dragon's Crown save (SAVE0.DAT)	龙之皇冠存档（SAVE0.DAT）
-Save archive (ZIP, RAR)	存档压缩包（ZIP、RAR）
+Save archive (ZIP, RAR)	存档压缩包
 Choose an archive of a PS3 save	选择 PS3 存档压缩包
 Dragon's Crown Pro PC in numbers	龙之皇冠 Pro PC 数据一览
 Your SAVE0.DAT files: overview, backups, export, import and restore.	SAVE0.DAT 总览、备份、导出、导入与还原
@@ -1173,3 +1173,161 @@ Delete...	删除…
 PS4 Touchpad moves the pointer by dragging your finger, like the touchpad of the PS4 version. PS Vita Direct Touch places the pointer where you touch the screen and a quick tap clicks there. Only physical touchscreens are affected, never a controller's touchpad. Applies at the next game start.	「PS4 触摸板」像 PS4 版那样拖动手指来移动指针；「PS Vita 直接触摸」把你触摸的位置设为指针，轻点即在该处点击。只影响实体触摸屏，不影响手柄触摸板。下次启动游戏生效。
 Infernal	地狱
 Ultimate	终极
+Compete with adventurers around the world	与世界上的冒险者一较高下
+Removing installed version...	正在移除已安装版本…
+Install update	安装更新
+Install update...	安装更新…
+Replace the complete package with this update?	要用此更新替换完整包吗？
+The complete package folder is replaced by the base game with this update laid over it, so the update can be removed later. The complete package stays in place until the new installation is ready and checked.	完整包文件夹会被替换成基础游戏并叠加此更新，这样以后可以移除更新。新安装准备好并通过检查前，完整包会保持原位。
+Saves, settings and DLC are kept.	存档、设置和 DLC 都会保留。
+Complete package	完整包
+This version is installed from a complete package. It can be replaced by the base game with this update laid over it.	此版本从完整包安装。可替换为基础游戏叠加此更新。
+Replace with update...	替换为更新…
+Finish the current operation before choosing an installation source.	请先完成当前操作，再选择安装来源。
+PKG file	PKG 文件
+extracted folder	已解包文件夹
+Installed versions	已安装版本
+Not ready: install it again.	未就绪：请重新安装。
+Required by an installed update.	已安装的更新需要它。
+Active version	当前版本
+Switch to this version	切换到此版本
+Wait for the current game files operation to finish.	请等待当前游戏文件操作完成。
+Base game	基础游戏
+To play the base game again, install its base package with Reinstall game. The complete package stays installed.	想再玩基础游戏，请用「重装游戏」安装它的基础包。完整包会保持安装。
+Base game.	基础游戏。
+Update laid over the base game. It can be removed.	叠加在基础游戏上的更新，可以移除。
+Complete package: the base game and the update in one. There is no separate update to remove.	完整包：基础游戏和更新在一起，没有单独的更新可移除。
+Close the game before switching the game version	切换游戏版本前请先关闭游戏
+Checking the installed version...	正在检查已安装版本…
+Unset DCP_GAME_BUILD before removing a version.	移除版本前请先取消设置 DCP_GAME_BUILD。
+Close the game before removing a version	移除版本前请先关闭游戏
+The active game is a complete package that already includes version 	当前游戏是完整包，已包含版本 
+Could not remove the installed version	无法移除已安装版本
+Close programs using the game files and try again.	请关闭占用游戏文件的程序后重试。
+Version removed: 	版本已移除：
+Auto uses OpenGL: no graphics card here can run the Vulkan renderer.	自动使用 OpenGL：本机没有能运行 Vulkan 的显卡。
+This system does not support Vulkan 1.1	此系统不支持 Vulkan 1.1
+Share Boss Battle Statistics	分享 Boss Battle 战绩
+A newer update is installed	已安装更新的新版本
+This update is older than the installed one. Remove the installed update first to go back.	此更新比已安装的旧。要回退请先移除已安装的更新。
+This game already contains this update	此游戏已包含该更新
+It was installed from a complete package that includes the update, so there is nothing to apply. Nothing was changed.	它是从包含此更新的完整包安装的，没有可应用的东西。什么都没改动。
+The installed complete package is not ready	已安装的完整包未就绪
+This version's folder holds a complete package that does not pass the check. Nothing was changed. Use Replace with update on the Play page to lay this update over the base game instead.	此版本文件夹里的完整包未通过检查。什么都没改动。请改用玩法页的「替换为更新」把此更新叠加到基础游戏上。
+This is the base game package	这是基础游戏包
+Install update needs an update package. Use Install game for the base game.	「安装更新」需要更新包。基础游戏请用「安装游戏」。
+This is an update package	这是更新包
+Install game needs the base game. Use Install update for an update package.	「安装游戏」需要基础游戏。更新包请用「安装更新」。
+Update for another game version	其它游戏版本的更新
+Install the matching game version before applying this update.	请先安装对应的游戏版本，再应用此更新。
+Another installation is running	另一个安装正在进行
+Another window or setup is changing the game files. Wait for it to finish, then try again.	另一个窗口或安装程序正在改动游戏文件。请等它完成后重试。
+Could not activate 	无法激活 
+Choose the PS3 save folder containing SAVE0.DAT	选择含 SAVE0.DAT 的 PS3 存档文件夹
+Choose a backup to import	选择要导入的备份
+Choose a PS3 save ZIP or decrypted SAVE0.DAT	选择 PS3 存档 ZIP 或解密的 SAVE0.DAT
+Character Integrity	角色完整性
+Shared resources	共享资源
+Converts a valid Dragon's Crown PS3 save with a supported layout, including decrypted saves from RPCS3. Encrypted saves require their matching PARAM.PFD. A valid decrypted SAVE0.DAT can be imported on its own. Your current save is backed up before replacement.	转换有效的龙之皇冠 PS3 存档（含 RPCS3 解密存档），需支持的布局。加密存档需对应的 PARAM.PFD。有效的解密 SAVE0.DAT 可单独导入。替换前会备份当前存档。
+Import backup	导入备份
+Restore a backup from any supported region.	从任意支持的区域还原备份。
+Import backup...	导入备份…
+Backup file	备份文件
+Source encryption	来源加密
+Decrypted using PARAM.PFD	用 PARAM.PFD 解密
+Already decrypted. PARAM.PFD is optional.	已解密，PARAM.PFD 可选。
+The selected save was left unchanged.	选中的存档未改动。
+Import failed.	导入失败。
+No backups yet. The launcher also makes one before every change it writes.	还没有备份。启动器在每次写入改动前也会自动备份。
+No backups of this save yet.	此存档还没有备份。
+No backups match this filter.	没有匹配的备份。
+Backup time	备份时间
+Region	区域
+Title ID	标题 ID
+Backup information	备份信息
+Missing (identified by its content)	缺失（按内容识别）
+Unreadable (identified by its content)	无法读取（按内容识别）
+The selected save is backed up first. The backup itself is not changed.	会先备份选中的存档，备份本身不变。
+Import...	导入…
+This save	此存档
+No backup information	没有备份信息
+Unreadable backup information	备份信息无法读取
+Leaderboard eligibility is tracked per character. Gold Held has its own eligibility.	排行榜资格按角色记录。持有的金币单独判定资格。
+No matching files or folders here.	没有匹配的文件或文件夹。
+Leaderboards	排行榜
+Combat	战斗
+Community	社区
+My Records	我的记录
+period	周期
+search	搜索
+ranked character	上榜角色
+ranked characters	上榜角色
+ranked player	上榜玩家
+ranked players	上榜玩家
+Bosses Defeated	击败 Boss
+Progress	进度
+Stages Played	游玩关卡
+Stages Cleared	通关关卡
+Completion	完成度
+Favorite Class	常用职业
+Character	角色
+updated	已更新
+bosses	Boss
+clears	通关
+progress	进度
+completion	完成度
+favorite	常用
+amount	数量
+mastery	精通
+integrity	完整性
+collection	收藏
+Gold Held is not eligible	金币不计入资格
+Not eligible for new competitive Leaderboard results.	不计入新的竞技排行榜成绩。
+Unknown Resource Integrity	资源完整性未知
+Shared resource integrity could not be verified	无法验证共享资源完整性
+Unknown Character Integrity	角色完整性未知
+Character integrity could not be verified	无法验证角色完整性
+Clean Resources	干净资源
+Gold Held is eligible	金币计入资格
+Clean Character	干净角色
+Eligible for competitive leaderboards	符合竞技排行榜资格
+Clean Characters	干净角色
+Cheats Used	金手指
+Editor Used	编辑器
+Cheats & Editor Used	金手指+编辑器
+Combat statistics appear when an adventure with a clean character ends, whether the stage was cleared or not.	用干净角色完成的冒险（无论是否通关）结束后会显示战斗统计。
+Defeat a boss in Boss Battle with Online Play on and a clean character to set the first record.	开启联机并用干净角色在 Boss Battle 中击败 Boss，即可创下首条记录。
+Characters and Gold Held appear here once clean characters are synced with Online Play on.	开启联机同步干净角色后，角色与持有的金币会显示在这里。
+Unlock a trophy with Online Play on and a clean character to set the first record.	开启联机并用干净角色解锁奖杯，即可创下首条记录。
+Trophy collections appear here once they are synced with Online Play on.	开启联机同步后，奖杯收藏会显示在这里。
+Clear a stage with Online Play on and a clean character to set the first record.	开启联机并用干净角色通关，即可创下首条记录。
+Most Bosses Defeated	击败 Boss 最多
+fastest	最快
+Fastest Boss Kill	单一 Boss 最快击杀（同难度同模式）。
+Boss Mastery	Boss 精通
+Different bosses defeated, out of 20.	击败的不同 Boss 数，共 20 个。
+All 20 Bosses: Fastest Clear	全部 20 Boss：最快通关
+All 20 bosses in one run (the game's Fight All), fastest combat time.	一次击败20 Boss（Fight All）最快战斗时间。
+All 20 Bosses: Most Clears	20 Boss：通关次数最多
+Runs that defeated all 20 bosses (Fight All).	击败20 Boss的次数（Fight All）。
+All 20 Bosses: Best Progress	全部 20 Boss：最佳进度
+Most bosses defeated in one run (Fight All).	一次击败最多 Boss 数（Fight All）。
+Stages won: the game's own stage clear, not a loss or a stage left.	通关关卡：游戏判定的通关，不含失败或中途离开。
+Every stage that reached its end: won, lost or left.	到达终点的每个关卡：胜、败或离开都算。
+Highest Level	最高等级
+The character's level at a clean stage end.	干净角色通关时的等级。
+Clean Trophy Unlocks	干净解锁奖杯
+New trophies earned with clean play.	干净游玩新获得的奖杯。
+Top Trophy Hunters	奖杯达人榜
+Each player's shared trophy collection, older trophies included. Not proof of clean play.	玩家共享的奖杯收藏，含旧奖杯。不代表干净游玩。
+Gold Held	金币
+The gold each player holds now in their richest save with clean gold: a balance, not the gold earned.	玩家当前最富存档里的金币（干净金币）：是余额，不是赚取的金币。
+Each character's level, reached as a clean character.	角色达到的等级，需为干净角色。
+Total Damage	总伤害
+Damage dealt to enemies, without overkill, in every stage played solo, in local co-op or online.	对各关卡敌人造成的伤害（不含过量伤害），含单人、本地联机和联机。
+Highest Hit	最高单击
+The largest damage one hit dealt to an enemy.	单次攻击对敌人造成的最大伤害。
+Enemies Defeated	击败敌人
+Enemies the game counts as defeated by the character.	游戏判定为该角色击败的敌人。
+Critical Hits	暴击次数
+Hits the game itself marked as critical.	游戏自身标记为暴击的攻击。
