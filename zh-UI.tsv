@@ -1798,3 +1798,17 @@ Percentage of stages played with each class	各职业游玩关卡占比
 Percentage of characters created for each class	各职业创建角色占比
 MOST CREATED CLASSES	创建最多职业
 Most Played Bosses	最常挑战头目
+Camera Mode	镜头模式
+Camera Zoom	镜头缩放
+Original (Default)	原始(默认)
+Stable	稳定
+Follow Player	跟随玩家
+Dynamic (Default)	动态(默认)
+Original keeps the game's camera. Stable smooths small camera movements and zoom changes. Follow Player keeps the camera on your character, also online; with several players on this PC the screen stays shared. Scripted scenes keep their own camera.	原始保持游戏原有镜头。稳定会平滑小幅镜头移动和缩放变化。跟随玩家让镜头始终跟着你的角色，联机时也一样；同一台电脑上有多名玩家时画面仍共用。过场剧情保留自己的镜头。
+Original keeps the game's camera. Stable smooths small camera movements and zoom changes. Follow Player keeps the camera on your character, also online; with several players on this PC the screen stays shared. Scripted scenes keep their own camera. Also in the in-game Options menu (F1).	原始保持游戏原有镜头。稳定会平滑小幅镜头移动和缩放变化。跟随玩家让镜头始终跟着你的角色，联机时也一样；同一台电脑上有多名玩家时画面仍共用。过场剧情保留自己的镜头。游戏内选项菜单(F1)中也可设置。
+Dynamic keeps the game's automatic zoom. A percentage fixes the world's size against the game's single-player view: lower values show more of the stage, higher values show characters larger. Small rooms and the stage's edges can hold the view closer. The HUD does not change.	动态保持游戏自动缩放。百分比会让世界大小相对游戏单人视角固定：数值越小看到的场景越多，越大人物显得越大。小房间和场景边缘可能让视野更近。HUD 不变。
+Dynamic keeps the game's automatic zoom. A percentage fixes the world's size against the game's single-player view: lower values show more of the stage, higher values show characters larger. Small rooms and the stage's edges can hold the view closer. The HUD does not change. Also in the in-game Options menu (F1).	动态保持游戏自动缩放。百分比会让世界大小相对游戏单人视角固定：数值越小看到的场景越多，越大人物显得越大。小房间和场景边缘可能让视野更近。HUD 不变。游戏内选项菜单(F1)中也可设置。
+was recognized, but this executable variant is not supported yet.	已识别，但此可执行变体尚不受支持。
+AI Companion Cooking	AI 伙伴烹饪
+Allow AI-controlled companions to prepare and serve food during cooking camps.	允许 AI 控制的伙伴在烹饪营地准备并端上食物。
+Not available for this build yet: its cooking camp has not been checked.	此版本暂不可用：其烹饪营地尚未经过检查。
