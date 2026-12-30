@@ -258,6 +258,8 @@ v1.4.0 新增的角色编辑器又带出一组同类词：**六个职业名**
 | `还原官方版.bat` | 还原官方 exe |
 | `config.example.json` | 自定义游戏路径的模板 |
 | `upstream.json` | 上游项目与适配版本的机器可读引用 |
+| `AGENT_HANDOFF.md` | 后续版本汉化与 GitHub 发布的 Agent 交接手册（含完整 SOP、红线、验收清单） |
+| `tools/source_ui_audit.py` | 按上游源码白名单审计语言包的工具（需 --root 指定源码目录） |
 | `save_editor.py` | 存档编辑器核心库 + 命令行（列角色/9套行囊/道具箱、改物品/词条/等级/攻击/耐久/金币/道具箱/伙伴） |
 | `save_editor_gui.py` | 存档编辑器图形界面（tkinter，双击 bat 启动；技能与人物状态只读） |
 | `save_items.tsv` | 装备ID → 名称（302 条，来自参考 xlsx） |
