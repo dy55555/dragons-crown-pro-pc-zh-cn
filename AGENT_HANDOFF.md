@@ -3,9 +3,10 @@
 > 给其他 agent 平台读的操作手册。照着做就能独立完成「上游发新版 → 补译 → 生成汉化 exe → 验证 → 部署 → 推送」全流程，
 > 不需要猜、不需要逆向 exe、不需要问主人。
 >
-> 当前基线：**上游 v1.7.0**（commit `4c4915a`，官方 exe SHA-256 `5876a752669624e72050c6cd73c7ff8d315efa4602ab13b33ca36d1197e2b5b2`），
-> 语言包 **1807 条**，汉化 exe SHA-256 `b94f2a9d0c3f72ff052c28071bfbcfb40d10a3ef5678791d0f4cd4b5d615dcc9`，
-> 本仓库最新提交 `49e78ef`。
+> 当前基线：**上游 v2.2.0**（commit `14d562f`，官方 zip SHA-256 `6c03e70b39652f698499fc6896b185074806dea259cc1e9446520eea21b3bbb2`，
+> 官方 exe SHA-256 `a9f8dece37be82b2888198d80d531ad4db6b290ff336d186fc9a8fecf0b89712`），
+> 语言包 **1874 条**，汉化 exe SHA-256 `2668b5695d185f46f9bab60e89d3497b152bba72f4558deecf5f2cd98ad5e787`，
+> 本仓库上一基线提交 `c7ee053`（v1.7.0 语言包 + 本交接手册）。
 
 ---
 
@@ -110,6 +111,7 @@ python tools/source_ui_audit.py \
   - **不能翻（内部键）**：职业名 `Fighter/Amazon/Elf/Dwarf/Wizard/Sorceress`（`ClassName()` 同时用于外观缓存路径和联机纹理键）；配置键、取值、JSON 字段名；日志/C++ mangled 符号；路径片段。
   - `Tr("A" "B")` 相邻字面量被扫描器拼成一条的伪条目（例如 `PLAYINSTALL GAME`、`On.Off.`），忽略即可。
 - 历史稳定基线：v1.7.0 源码 1766 条，语言包 1807 条，`missing=41` = 6 条职业名内部键 + 35 条拼接伪条目。**如果新版审计回到这个 41，说明没有真实漏译。**
+- **v2.2.0 起上游合入 Android 移植**：审计 `missing` 中大量是 Android 专用界面（`android_driver_page.cpp`、`android_storage_page.cpp`、触屏控制、Android 提示等），Windows 版 exe 里并不存在，**不要为了把审计数字刷零而补译**，否则会撑大 `zh-overlay.ttf`。判断方法：在官方 exe 里查 `en+\0` 且前一字节为 NUL 是否落在 UI 字符串池（启动器约 `0x13b0000–0x1450000`，F1/F10 菜单 `0x18c8000–0x18cc000` 与 `0x2aae000–0x2ab4000`，以及游戏内金手指/编辑器界面串区）。v2.2.0 审计：源串 2068、语言包 1874、`missing=287` = 6 条职业名内部键 + 240 条 Android/非 Windows 界面串 + 8 条内部标签/取值（`unavailable`/`Close`/`Screen` 等）+ 33 条拼接伪条目；Windows 版界面无真实漏译。
 
 ### Step 2 · 补译文到 `zh-UI.tsv`
 
@@ -178,6 +180,11 @@ PY
   特征：`cmp ecx,0dh / ja / mov eax,ecx / lea rcx,[rip+table] / movsxd rax,[rcx+rax*4] / add rax,rcx / ret`，并校验表项 0/11/12 指向 `Play/Saves/Home`。
   若新版改了编译器优化导致找不到，先反汇编 `PageName()` 再调整特征，**不要退回单字借字节方案**。
 - 同时确认新增的显示标签不是内部键。例如 v1.7.0 的 `Stable/Follow Player/Original (Default)` 只是 `labels[]` 显示名，真实配置键是 `original/0/1/2` 和 `kAiCompanionCookingKey`，安全。
+- v2.2.0 新增的几类特殊情况已在脚本里处理，后续版本先核对再沿用：
+  - `The list of saved assignments is full. Forget the ones that are not connected first.` 前一字节是 int 常量 `0xffffffff` 而不是 NUL，通用替换定位不到，已加入 `SPECIAL_ANCHORS` 定点写；
+  - `Still preparing the character art (` 和 ` s)...` 是 `TrValue("…(" + 秒数 + " s)...")` 动态拼接，`zh-UI.tsv` 分两段补译；
+  - `Player 1` 既是启动器选项标签，也是 `src/boss_battle_hook.c` 的 Boss Battle 默认角色名，后者由 `EXTRA_SKIP_ANCHORS` 保护保持英文，只译启动器的「玩家 1」；
+  - `unavailable` 是 `leaderboard_model.cpp` / `leaderboard_page.cpp` 的比较键，`Close`/`Screen`/`Selected`/`To`/`(update)`/`System` 在 Windows 版里不是独立界面串，全部不译。
 - 顺手比对 zip 里其他文件与安装目录（`README.txt`、`trg-updater.exe`、DLL、`recomplauncher.json` 等），确认是否存在配套文件变更，避免只换 exe 造成版本混搭。
 
 ### Step 5 · 生成汉化 exe 并做完整回归

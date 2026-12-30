@@ -84,6 +84,15 @@ INTERNAL_KEY_ANCHORS = (
     (b"\x00Router configuration\x00", b"Router configuration"),
 )
 
+# 非界面用的同名串保护：通用替换按「前一字节是 NUL」匹配整串，
+# 这里再加一层上下文保护，避免把游戏侧同名词改坏。
+# 例如 v2.2.0 的 Player 1 既出现在启动器选项标签（0x13e47xx 附近），
+# 也出现在 Boss Battle 的默认角色名（src/boss_battle_hook.c 的 "Player 1"），
+# 后者不是启动器界面，不能改。
+EXTRA_SKIP_ANCHORS = (
+    (b"\x00Player 1\x00the game's online prompt cannot run here\x00", b"Player 1"),
+)
+
 # 定点补丁：(英文锚点, 汉化后锚点, 目标串在英文锚点内的偏移, 英文原文, 中文译文)
 # 用整段上下文做锚点，而不是写死文件偏移 —— 这样 exe 升级后只要界面结构没大改，
 # 锚点仍能命中，一键汉化可跨版本复用。
@@ -94,6 +103,12 @@ SPECIAL_ANCHORS = (
      11, "About", "关于"),
     # 语言显示名：小写 russian 是内部键（绝不能动），紧跟的才是显示名
     (b"russian\x00Russian\x00", b"russian\x00" + "俄语".encode(), 8, "Russian", "俄语"),
+    # v2.2.0 手柄分配提示：前面紧跟 int 常量 0xffffffff 而不是 NUL，
+    # 通用替换按「前一字节是 NUL」定位不到，只能按上下文锚点定点写。
+    (b"\xff\xff\xff\xffThe list of saved assignments is full. Forget the ones that are not connected first.\x00",
+     b"\xff\xff\xff\xff" + "已存分配已满，请先忘记未连接手柄的分配。".encode(),
+     4, "The list of saved assignments is full. Forget the ones that are not connected first.",
+     "已存分配已满，请先忘记未连接手柄的分配。"),
 )
 
 # 源码 PageName() 的返回值不是直接 lea，而是一张 int32 相对偏移表：
@@ -155,6 +170,24 @@ def internal_key_spans(data: bytes) -> set[int]:
     """
     spans: set[int] = set()
     for anchor, word in INTERNAL_KEY_ANCHORS:
+        wb = word.encode() if isinstance(word, str) else word
+        word_off = anchor.find(wb)
+        if word_off < 0:
+            continue
+        i = 0
+        while True:
+            i = data.find(anchor, i)
+            if i < 0:
+                break
+            spans.add(i + word_off)
+            i += 1
+    return spans
+
+
+def extra_skip_spans(data: bytes) -> set[int]:
+    """返回非启动器界面、不能汉化的同名串位置（见 EXTRA_SKIP_ANCHORS）。"""
+    spans: set[int] = set()
+    for anchor, word in EXTRA_SKIP_ANCHORS:
         wb = word.encode() if isinstance(word, str) else word
         word_off = anchor.find(wb)
         if word_off < 0:
@@ -623,6 +656,10 @@ def patch_special(buf: bytearray, pe: PE) -> list[tuple[str, int]]:
                 if any(buf[p + slot + k] != 0 for k in range(extra)):
                     i += 1
                     continue
+            # 译文比原文短时把原英文槽剩余字节清零，避免残留旧英文 /
+            # 干扰 --check 对锚点的判断
+            keep = max(slot, need)
+            buf[p:p + keep] = b"\0" * keep
             buf[p:p + need] = zb + b"\0"
             hit += 1
             i += len(anchor)
@@ -817,6 +854,8 @@ def do_apply(exe: Path, restore: bool, check: bool):
     protected = internal_key_spans(data)
     if protected:
         print(f"内部键保护 : {len(protected)} 处（如 Cheats 签名筛选键，防止金手指失效）")
+    # 非界面同名串（例如 Boss Battle 的默认角色名 "Player 1"）同样跳过
+    protected |= extra_skip_spans(data)
 
     # 逐条收集：字符串副本位置
     jobs = []

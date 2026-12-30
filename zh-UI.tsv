@@ -1812,3 +1812,70 @@ was recognized, but this executable variant is not supported yet.	已识别，�
 AI Companion Cooking	AI 伙伴烹饪
 Allow AI-controlled companions to prepare and serve food during cooking camps.	允许 AI 控制的伙伴在烹饪营地准备并端上食物。
 Not available for this build yet: its cooking camp has not been checked.	此版本暂不可用：其烹饪营地尚未经过检查。
+Press %s to run it.	按 %s 执行。
+Press %s to copy it.	按 %s 复制。
+%s or Enter	%s或回车
+D-pad  Select	十字键  选择
+Controller: %s = OK, %s = cancel	手柄：%s 确定，%s 取消
+Up/Down or D-pad: choose   Enter or %s: OK   Esc or %s: cancel	上/下或十字键：选择   回车或 %s：确定   Esc 或 %s：取消
+Install game	安装游戏
+Reinstall game	重装游戏
+Choose the game's PS4 package (.pkg), or the folder it was extracted to.	选择游戏的 PS4 安装包（.pkg），或它解压到的文件夹。
+Choose the update package (.pkg), or the folder it was extracted to.	选择更新包（.pkg），或它解压到的文件夹。
+Sets the game's aspect ratio and the Window size choices. Automatic matches the selected display.	设置游戏画面比例与窗口大小选项。自动会匹配所选显示器。
+Automatic (Match Display)	自动（匹配显示）
+True Aspect Ratio	真实比例
+Keeps the game's proportions and shows more of the stage above and below. Screens with a fixed picture stay 16:9 with black bars. Off squeezes the 16:9 picture into the shape. Available with 16:10, 4:3 and 5:4.	保持游戏比例，上下显示更多场景。固定画面比例的场景仍为 16:9 并带黑边。关闭会把 16:9 画面挤进屏幕形状。仅适用于 16:10、4:3 和 5:4。
+This game build's scene projection is not verified; True Aspect Ratio is not available for it.	此游戏版本的场景投影尚未验证，无法使用真实比例。
+Keyboard Player	键盘玩家
+The player the keyboard plays. Auto shares Player 1 with the first controller, or plays it alone without one, and never takes a player from a controller. Player 1 to 4 keeps that player for the keyboard while another is free; controllers take the others. Disabled turns the keyboard off as a game controller; hotkeys, the Options menu and text entry keep working. Applies at the next game start.	键盘控制的玩家。自动：与第一个手柄共用玩家 1，没有手柄时独自使用玩家 1，但绝不会抢走手柄的玩家。玩家 1 至 4：只要还有空闲玩家，就将其留给键盘；手柄使用其余玩家。禁用：关闭键盘的游戏手柄功能，热键、选项菜单和文本输入仍可用。下次启动游戏生效。
+Auto (Default)	默认自动
+Player 1	玩家 1
+Player 2	玩家 2
+Player 3	玩家 3
+Player 4	玩家 4
+Disabled	禁用
+Controller Assignment	手柄分配
+Chooses the player each connected controller plays. Auto keeps the automatic order. Controllers that Steam Input, DS4Windows or ViGEm add are listed like any other; set one to Disabled to leave it out. An assignment covers every controller of the same model, is kept while the controller is unplugged and applies at the next game start. A controller assigned to a player gets it even where Keyboard Player keeps it; the keyboard then shares that player.	选择每个已连接手柄控制的玩家。自动：保持自动顺序。Steam Input、DS4Windows 或 ViGEm 添加的手柄也会列出；设为禁用即可排除。分配对同型号手柄都生效，拔出后仍保留，下次启动游戏生效。已分配玩家的手柄即使该玩家被键盘玩家设置保留，也会直接获得，此时键盘与其共用。
+Two controllers ask for the same player: the first one detected gets it, and the other takes a free player.	两个手柄请求同一玩家时：先检测到的获得该玩家，另一个占用空闲玩家。
+identical controllers: Disabled covers all of them, a player goes to the first detected.	同型号手柄：禁用覆盖全部，指定玩家给先检测到的。
+saved for controllers that are not connected.	为未连接的手柄保存的分配。
+Detected controllers	已检测手柄
+None. Connect a controller to assign it a player.	无。连接手柄后即可为其分配玩家。
+Saved assignments	已存分配
+Forget	忘记
+Forget the assignments of controllers that are not connected?	忘记未连接手柄的分配？
+Forgot the assignments of controllers that are not connected.	已忘记未连接手柄的分配。
+The list of saved assignments is full. Forget the ones that are not connected first.	已存分配已满，请先忘记未连接手柄的分配。
+Enable this option to let other players on the shared server, whatever client they use, see your Online name and send you a friend request.	开启后，共享服务器上的其他玩家（任何客户端）可看到你的联机昵称并发送好友申请。
+Other players on the shared server, whatever client they use, can see your Online name and send you a friend request.	共享服务器上的其他玩家（任何客户端）可看到你的联机昵称并发送好友申请。
+Unrecognized version	未知版本
+Unknown platform	未知平台
+Other client	其他端
+Unidentified client	未识别客户端
+Nintendo Controls	任天堂布局
+Swaps Cross with Circle and Square with Triangle on every controller. Menu buttons and button pictures are separate settings.	在所有手柄上交换 × 与 ○、□ 与 △。菜单按键与按键图标是独立设置。
+Swaps Cross with Circle and Square with Triangle on every controller. Japanese Menu Buttons and Controller prompts are separate settings. Applies at the next game start.	在所有手柄上交换 × 与 ○、□ 与 △。日版菜单按键与手柄提示是独立设置。下次启动游戏生效。
+Stop Cooking Timer	停止烹饪计时
+Stops the cooking countdown, allowing you to cook at your own pace. Turn it off to resume the countdown.	停止烹饪倒计时，让你按自己的节奏烹饪。关闭后恢复倒计时。
+Square	□
+Triangle	△
+Ended abnormally	异常结束
+Shows a sample notification and its sound. Left and right choose the grade; %s shows it. Nothing is unlocked or saved.	显示示例通知与音效。左右选择等级，%s 播放。不会解锁或保存任何内容。
+Undetermined history: a cheat was recorded and this character may be the one that used it.	历史未确定：有金手指使用记录，此角色可能是使用者。
+Identity awaiting resolution: it is settled the next time the game saves.	身份待确认：下次游戏保存时确定。
+Integrity file unavailable: the integrity data is damaged or could not be written.	完整性文件不可用：完整性数据损坏或无法写入。
+Read failure: the integrity data could not be read. Try again.	读取失败：无法读取完整性数据，请重试。
+Incompatible version: the integrity data was written by a newer version of the launcher.	版本不兼容：完整性数据由更新版本的启动器写入。
+Online Play is required to use Friends	使用好友需开启联机功能
+Online Play is required to use the Lobby	使用大厅需开启联机功能
+Trophy 	奖杯 
+Online service version 	联机服务版本 
+Needed: 	需要: 
+Share of players with a synced collection, since 	同步收藏玩家占比，始于 
+ result(s) waiting for the other players of the fight.	 条结果正在等待同场其他玩家。
+Lv 	Lv 
+ more players are not shown.	 名玩家未显示
+Still preparing the character art (	正在准备角色立绘（
+ s)...	 秒)
+Still preparing the character art (%s)...	正在准备角色立绘（%s 秒）...
